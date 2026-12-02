@@ -22,7 +22,6 @@ namespace WindowsFormsApp1
 
         private void btnPrix_Click(object sender, EventArgs e)
         {
-            Ouvrir(new frmPrix());
         }
 
         private void btnPartie_Click(object sender, EventArgs e)
@@ -37,7 +36,6 @@ namespace WindowsFormsApp1
 
         private void btnStatistiques_Click(object sender, EventArgs e)
         {
-            Ouvrir(new frmStatistiques());
         }
 
         private void btnQuitter_Click(object sender, EventArgs e)

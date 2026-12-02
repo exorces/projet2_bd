@@ -61,23 +61,11 @@
     <Compile Include="frmPartie.Designer.cs">
       <DependentUpon>frmPartie.cs</DependentUpon>
     </Compile>
-    <Compile Include="frmPrix.cs">
-      <SubType>Form</SubType>
-    </Compile>
-    <Compile Include="frmPrix.Designer.cs">
-      <DependentUpon>frmPrix.cs</DependentUpon>
-    </Compile>
     <Compile Include="frmRapports.cs">
       <SubType>Form</SubType>
     </Compile>
     <Compile Include="frmRapports.Designer.cs">
       <DependentUpon>frmRapports.cs</DependentUpon>
-    </Compile>
-    <Compile Include="frmStatistiques.cs">
-      <SubType>Form</SubType>
-    </Compile>
-    <Compile Include="frmStatistiques.Designer.cs">
-      <DependentUpon>frmStatistiques.cs</DependentUpon>
     </Compile>
     <Compile Include="golf.designer.cs">
       <AutoGen>True</AutoGen>
@@ -94,14 +82,8 @@
     <EmbeddedResource Include="frmPartie.resx">
       <DependentUpon>frmPartie.cs</DependentUpon>
     </EmbeddedResource>
-    <EmbeddedResource Include="frmPrix.resx">
-      <DependentUpon>frmPrix.cs</DependentUpon>
-    </EmbeddedResource>
     <EmbeddedResource Include="frmRapports.resx">
       <DependentUpon>frmRapports.cs</DependentUpon>
-    </EmbeddedResource>
-    <EmbeddedResource Include="frmStatistiques.resx">
-      <DependentUpon>frmStatistiques.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="Properties\Resources.resx">
       <Generator>ResXFileCodeGenerator</Generator>
