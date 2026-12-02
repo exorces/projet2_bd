@@ -1,0 +1,162 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ordesignerObjectsDiagram dslVersion="1.0.0.0" absoluteBounds="0, 0, 14.25, 16.375" name="golf">
+  <DataContextMoniker Name="/GolfDataContext" />
+  <nestedChildShapes>
+    <classShape Id="d0dc39de-74e1-4142-b8d1-4141a83f4af7" absoluteBounds="3.5, 6.75, 2, 3.8862125651041666">
+      <DataClassMoniker Name="/GolfDataContext/Abonnement" />
+      <nestedChildShapes>
+        <elementListCompartment Id="e00a57f4-99e3-4f3d-8b11-b355bcf96bf8" absoluteBounds="3.515, 7.21, 1.9700000000000002, 3.3262125651041665" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="99fe4325-df80-42e0-ab35-919cf1f9bd99" absoluteBounds="3.75, 1, 2, 1.3862939453125003">
+      <DataClassMoniker Name="/GolfDataContext/TypesEmploye" />
+      <nestedChildShapes>
+        <elementListCompartment Id="53093389-eadf-41b5-8df2-bb9569a46465" absoluteBounds="3.765, 1.46, 1.9700000000000002, 0.8262939453125" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="fc8caef8-f074-4bcc-a879-1cc9e0ea64cc" absoluteBounds="6.25, 14, 2, 2.1554996744791666">
+      <DataClassMoniker Name="/GolfDataContext/Dependant" />
+      <nestedChildShapes>
+        <elementListCompartment Id="330feafc-57b5-4306-9705-31a5d6df02bf" absoluteBounds="6.265, 14.46, 1.9700000000000002, 1.5954996744791665" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="e74d8fb0-0092-4af5-836e-929494ed89e2" absoluteBounds="12, 7.75, 2, 1.9631982421874996">
+      <DataClassMoniker Name="/GolfDataContext/Depense" />
+      <nestedChildShapes>
+        <elementListCompartment Id="59dd86d6-8920-48a7-88d3-3fa31a469c15" absoluteBounds="12.015, 8.21, 1.9700000000000002, 1.4031982421875" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="80866955-cdc3-43be-8ece-b2a082695fba" absoluteBounds="6.5, 6.625, 2, 4.0785139973958335">
+      <DataClassMoniker Name="/GolfDataContext/Employe" />
+      <nestedChildShapes>
+        <elementListCompartment Id="33eadb1e-6844-43ad-a73e-e55e518d2ecc" absoluteBounds="6.515, 7.085, 1.9700000000000002, 3.518513997395833" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="634d1a29-dbfa-4672-98b1-16f8df9fdd08" absoluteBounds="9.25, 4.875, 2, 1.7708968098958326">
+      <DataClassMoniker Name="/GolfDataContext/PartiesJouee" />
+      <nestedChildShapes>
+        <elementListCompartment Id="76fc3139-b71b-45c3-82a0-a5cf985d13e8" absoluteBounds="9.265, 5.335, 1.9700000000000002, 1.2108968098958333" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="989a6859-5164-4a8c-9276-d401b46b4ddf" absoluteBounds="3.5, 3.875, 2, 1.7708968098958326">
+      <DataClassMoniker Name="/GolfDataContext/PrixDepensesAbonnement" />
+      <nestedChildShapes>
+        <elementListCompartment Id="cfdc92c4-2cc1-4e92-a9d5-be89be169ab9" absoluteBounds="3.515, 4.335, 1.9700000000000002, 1.2108968098958333" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="cf4fa248-ec75-4cef-96ca-64486584ee66" absoluteBounds="0.75, 8, 2, 1.3862939453124987">
+      <DataClassMoniker Name="/GolfDataContext/Province" />
+      <nestedChildShapes>
+        <elementListCompartment Id="1ca75a07-8a29-4251-a9a4-501f20ee6aae" absoluteBounds="0.765, 8.46, 1.9700000000000002, 0.8262939453125" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="c2bb9161-2685-4e0a-b8cc-49d0b36bb75a" absoluteBounds="6.25, 3.625, 2, 1.3862939453125005">
+      <DataClassMoniker Name="/GolfDataContext/Reabonnement" />
+      <nestedChildShapes>
+        <elementListCompartment Id="e305a0c5-4be2-414f-bddc-3c53ce14e08a" absoluteBounds="6.265, 4.085, 1.9700000000000002, 0.8262939453125" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="937ee077-f188-41d7-a828-116a9d24e8fc" absoluteBounds="9.25, 7.875, 2, 1.5785953776041666">
+      <DataClassMoniker Name="/GolfDataContext/Service" />
+      <nestedChildShapes>
+        <elementListCompartment Id="90476de1-123a-4682-bba0-3ff177f8c0ba" absoluteBounds="9.265, 8.335, 1.9700000000000002, 1.0185953776041665" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="955b4c1b-90ff-43a3-a057-97aa266a3ef9" absoluteBounds="6.5, 0.875, 2, 1.7708968098958329">
+      <DataClassMoniker Name="/GolfDataContext/Terrain" />
+      <nestedChildShapes>
+        <elementListCompartment Id="983899f9-9182-4ce9-84b3-5e6f18119b17" absoluteBounds="6.515, 1.335, 1.9700000000000002, 1.2108968098958333" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="5a2c7d45-96d5-495d-8294-de5fc33d0b93" absoluteBounds="0.75, 5, 2, 1.3862939453125005">
+      <DataClassMoniker Name="/GolfDataContext/TypesAbonnement" />
+      <nestedChildShapes>
+        <elementListCompartment Id="84692bcf-0309-48ae-a693-ba237bb242e3" absoluteBounds="0.765, 5.46, 1.9700000000000002, 0.8262939453125" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <associationConnector edgePoints="[(4.5 : 10.6362125651042); (4.5 : 15.0777498372396); (6.25 : 15.0777498372396)]" fixedFrom="Algorithm" fixedTo="Algorithm">
+      <AssociationMoniker Name="/GolfDataContext/Abonnement/Abonnement_Dependant" />
+      <nodes>
+        <classShapeMoniker Id="d0dc39de-74e1-4142-b8d1-4141a83f4af7" />
+        <classShapeMoniker Id="fc8caef8-f074-4bcc-a879-1cc9e0ea64cc" />
+      </nodes>
+    </associationConnector>
+    <associationConnector edgePoints="[(4.5 : 6.75); (4.5 : 6.5); (4.94791866666667 : 6.5 : JumpStart); (5.11458533333333 : 6.5 : JumpEnd); (5.57291666666667 : 6.5 : JumpStart); (5.83333333333333 : 6.5 : JumpEnd); (6.25 : 6.5); (6.25 : 10.9535139973958); (11.625 : 10.9535139973958); (11.625 : 8.73159912109375); (12 : 8.73159912109375)]" fixedFrom="Algorithm" fixedTo="Algorithm">
+      <AssociationMoniker Name="/GolfDataContext/Abonnement/Abonnement_Depense" />
+      <nodes>
+        <classShapeMoniker Id="d0dc39de-74e1-4142-b8d1-4141a83f4af7" />
+        <classShapeMoniker Id="e74d8fb0-0092-4af5-836e-929494ed89e2" />
+      </nodes>
+    </associationConnector>
+    <associationConnector edgePoints="[(5.65625 : 2.3862939453125); (5.65625 : 6.65625); (6.16666666666667 : 6.65625 : JumpStart); (6.33333333333333 : 6.65625 : JumpEnd); (6.5 : 6.65625)]" fixedFrom="Algorithm" fixedTo="Algorithm">
+      <AssociationMoniker Name="/GolfDataContext/TypesEmploye/TypesEmploye_Employe" />
+      <nodes>
+        <classShapeMoniker Id="99fe4325-df80-42e0-ab35-919cf1f9bd99" />
+        <classShapeMoniker Id="80866955-cdc3-43be-8ece-b2a082695fba" />
+      </nodes>
+    </associationConnector>
+    <associationConnector edgePoints="[(5.031252 : 6.75); (5.031252 : 5.89589680989583); (5.57291666666667 : 5.89589680989583 : JumpStart); (5.73958333333333 : 5.89589680989583 : JumpEnd); (5.79166666666667 : 5.89589680989583 : JumpStart); (5.95833333333333 : 5.89589680989583 : JumpEnd); (6 : 5.89589680989583); (6 : 5.78689697265625); (9.25 : 5.78689697265625)]" fixedFrom="Algorithm" fixedTo="Algorithm">
+      <AssociationMoniker Name="/GolfDataContext/Abonnement/Abonnement_PartiesJouee" />
+      <nodes>
+        <classShapeMoniker Id="d0dc39de-74e1-4142-b8d1-4141a83f4af7" />
+        <classShapeMoniker Id="634d1a29-dbfa-4672-98b1-16f8df9fdd08" />
+      </nodes>
+    </associationConnector>
+    <associationConnector edgePoints="[(2.75 : 8.69314697265625); (3.5 : 8.69314697265625)]" fixedFrom="Algorithm" fixedTo="Algorithm">
+      <AssociationMoniker Name="/GolfDataContext/Province/Province_Abonnement" />
+      <nodes>
+        <classShapeMoniker Id="cf4fa248-ec75-4cef-96ca-64486584ee66" />
+        <classShapeMoniker Id="d0dc39de-74e1-4142-b8d1-4141a83f4af7" />
+      </nodes>
+    </associationConnector>
+    <associationConnector edgePoints="[(1.75 : 8); (1.75 : 6.671875); (2.95224772135417 : 6.671875 : JumpStart); (3.20833333333333 : 6.671875 : JumpEnd); (3.34007912820513 : 6.671875 : JumpStart); (3.50674579487179 : 6.671875 : JumpEnd); (5.49479166666667 : 6.671875 : JumpStart); (5.66145833333333 : 6.671875 : JumpEnd); (6.16666666666667 : 6.671875 : JumpStart); (6.33333333333333 : 6.671875 : JumpEnd); (6.5 : 6.671875)]" fixedFrom="Algorithm" fixedTo="Algorithm">
+      <AssociationMoniker Name="/GolfDataContext/Province/Province_Employe" />
+      <nodes>
+        <classShapeMoniker Id="cf4fa248-ec75-4cef-96ca-64486584ee66" />
+        <classShapeMoniker Id="80866955-cdc3-43be-8ece-b2a082695fba" />
+      </nodes>
+    </associationConnector>
+    <associationConnector edgePoints="[(5.5 : 6.75); (5.875 : 6.375); (5.875 : 4.31814697265625); (6.25 : 4.31814697265625)]" fixedFrom="NotFixed" fixedTo="Algorithm">
+      <AssociationMoniker Name="/GolfDataContext/Abonnement/Abonnement_Reabonnement" />
+      <nodes>
+        <classShapeMoniker Id="d0dc39de-74e1-4142-b8d1-4141a83f4af7" />
+        <classShapeMoniker Id="c2bb9161-2685-4e0a-b8cc-49d0b36bb75a" />
+      </nodes>
+    </associationConnector>
+    <associationConnector edgePoints="[(11.25 : 8.24079956054688); (12 : 8.24079956054688)]" fixedFrom="Algorithm" fixedTo="Algorithm">
+      <AssociationMoniker Name="/GolfDataContext/Service/Service_Depense" />
+      <nodes>
+        <classShapeMoniker Id="937ee077-f188-41d7-a828-116a9d24e8fc" />
+        <classShapeMoniker Id="e74d8fb0-0092-4af5-836e-929494ed89e2" />
+      </nodes>
+    </associationConnector>
+    <associationConnector edgePoints="[(8.5 : 8.66429768880208); (9.25 : 8.66429768880208)]" fixedFrom="Algorithm" fixedTo="Algorithm">
+      <AssociationMoniker Name="/GolfDataContext/Employe/Employe_Service" />
+      <nodes>
+        <classShapeMoniker Id="80866955-cdc3-43be-8ece-b2a082695fba" />
+        <classShapeMoniker Id="937ee077-f188-41d7-a828-116a9d24e8fc" />
+      </nodes>
+    </associationConnector>
+    <associationConnector edgePoints="[(8.5 : 1.76044840494792); (10.25 : 1.76044840494792); (10.25 : 4.875)]" fixedFrom="Algorithm" fixedTo="Algorithm">
+      <AssociationMoniker Name="/GolfDataContext/Terrain/Terrain_PartiesJouee" />
+      <nodes>
+        <classShapeMoniker Id="955b4c1b-90ff-43a3-a057-97aa266a3ef9" />
+        <classShapeMoniker Id="634d1a29-dbfa-4672-98b1-16f8df9fdd08" />
+      </nodes>
+    </associationConnector>
+    <associationConnector edgePoints="[(2.75 : 6.3862939453125); (3.125 : 6.7612939453125); (3.125 : 6.37346253846154); (3.50153746153846 : 6.75)]" fixedFrom="NotFixed" fixedTo="NotFixed">
+      <AssociationMoniker Name="/GolfDataContext/TypesAbonnement/TypesAbonnement_Abonnement" />
+      <nodes>
+        <classShapeMoniker Id="5a2c7d45-96d5-495d-8294-de5fc33d0b93" />
+        <classShapeMoniker Id="d0dc39de-74e1-4142-b8d1-4141a83f4af7" />
+      </nodes>
+    </associationConnector>
+    <associationConnector edgePoints="[(2.75 : 5.32294840494792); (3.5 : 5.32294840494792)]" fixedFrom="Algorithm" fixedTo="Algorithm">
+      <AssociationMoniker Name="/GolfDataContext/TypesAbonnement/TypesAbonnement_PrixDepensesAbonnement" />
+      <nodes>
+        <classShapeMoniker Id="5a2c7d45-96d5-495d-8294-de5fc33d0b93" />
+        <classShapeMoniker Id="989a6859-5164-4a8c-9276-d401b46b4ddf" />
+      </nodes>
+    </associationConnector>
+  </nestedChildShapes>
+</ordesignerObjectsDiagram>

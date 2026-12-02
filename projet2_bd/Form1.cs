@@ -1,11 +1,4 @@
 ﻿using System;
-using System.Collections.Generic;
-using System.ComponentModel;
-using System.Data;
-using System.Drawing;
-using System.Linq;
-using System.Text;
-using System.Threading.Tasks;
 using System.Windows.Forms;
 
 namespace WindowsFormsApp1
@@ -15,6 +8,41 @@ namespace WindowsFormsApp1
         public Form1()
         {
             InitializeComponent();
+        }
+
+        private void Ouvrir(Form f)
+        {
+            using (f)
+            {
+                Hide();
+                f.ShowDialog(this);
+                Show();
+            }
+        }
+
+        private void btnPrix_Click(object sender, EventArgs e)
+        {
+            Ouvrir(new frmPrix());
+        }
+
+        private void btnPartie_Click(object sender, EventArgs e)
+        {
+            Ouvrir(new frmPartie());
+        }
+
+        private void btnRapports_Click(object sender, EventArgs e)
+        {
+            Ouvrir(new frmRapports());
+        }
+
+        private void btnStatistiques_Click(object sender, EventArgs e)
+        {
+            Ouvrir(new frmStatistiques());
+        }
+
+        private void btnQuitter_Click(object sender, EventArgs e)
+        {
+            Application.Exit();
         }
     }
 }

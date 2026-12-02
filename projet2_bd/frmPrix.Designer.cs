@@ -1,0 +1,147 @@
+﻿namespace WindowsFormsApp1
+{
+    partial class frmPrix
+    {
+        /// <summary>
+        /// Required designer variable.
+        /// </summary>
+        private System.ComponentModel.IContainer components = null;
+
+        /// <summary>
+        /// Clean up any resources being used.
+        /// </summary>
+        /// <param name="disposing">true if managed resources should be disposed; otherwise, false.</param>
+        protected override void Dispose(bool disposing)
+        {
+            if (disposing && (components != null))
+            {
+                components.Dispose();
+            }
+            base.Dispose(disposing);
+        }
+
+        #region Windows Form Designer generated code
+
+        /// <summary>
+        /// Required method for Designer support - do not modify
+        /// the contents of this method with the code editor.
+        /// </summary>
+        private void InitializeComponent()
+        {
+            this.lblTitre = new System.Windows.Forms.Label();
+            this.lblInfo = new System.Windows.Forms.Label();
+            this.dgvPrix = new System.Windows.Forms.DataGridView();
+            this.btnEnregistrer = new System.Windows.Forms.Button();
+            this.btnAnnuler = new System.Windows.Forms.Button();
+            this.btnFermer = new System.Windows.Forms.Button();
+            ((System.ComponentModel.ISupportInitialize)(this.dgvPrix)).BeginInit();
+            this.SuspendLayout();
+            //
+            // lblTitre
+            //
+            this.lblTitre.AutoSize = true;
+            this.lblTitre.Font = new System.Drawing.Font("Segoe UI", 16F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lblTitre.Location = new System.Drawing.Point(20, 15);
+            this.lblTitre.Name = "lblTitre";
+            this.lblTitre.Size = new System.Drawing.Size(360, 30);
+            this.lblTitre.TabIndex = 0;
+            this.lblTitre.Text = "Prix et dépenses obligatoires";
+            //
+            // lblInfo
+            //
+            this.lblInfo.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Left)
+            | System.Windows.Forms.AnchorStyles.Right)));
+            this.lblInfo.Location = new System.Drawing.Point(22, 55);
+            this.lblInfo.Name = "lblInfo";
+            this.lblInfo.Size = new System.Drawing.Size(836, 40);
+            this.lblInfo.TabIndex = 1;
+            //
+            // dgvPrix
+            //
+            this.dgvPrix.AllowUserToAddRows = false;
+            this.dgvPrix.AllowUserToDeleteRows = false;
+            this.dgvPrix.AllowUserToResizeRows = false;
+            this.dgvPrix.Anchor = ((System.Windows.Forms.AnchorStyles)((((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Bottom)
+            | System.Windows.Forms.AnchorStyles.Left)
+            | System.Windows.Forms.AnchorStyles.Right)));
+            this.dgvPrix.BackgroundColor = System.Drawing.SystemColors.Window;
+            this.dgvPrix.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
+            this.dgvPrix.EditMode = System.Windows.Forms.DataGridViewEditMode.EditOnEnter;
+            this.dgvPrix.Location = new System.Drawing.Point(22, 100);
+            this.dgvPrix.MultiSelect = false;
+            this.dgvPrix.Name = "dgvPrix";
+            this.dgvPrix.RowHeadersWidth = 30;
+            this.dgvPrix.Size = new System.Drawing.Size(836, 240);
+            this.dgvPrix.TabIndex = 2;
+            this.dgvPrix.CellParsing += new System.Windows.Forms.DataGridViewCellParsingEventHandler(this.dgvPrix_CellParsing);
+            this.dgvPrix.CellValidating += new System.Windows.Forms.DataGridViewCellValidatingEventHandler(this.dgvPrix_CellValidating);
+            this.dgvPrix.DataError += new System.Windows.Forms.DataGridViewDataErrorEventHandler(this.dgvPrix_DataError);
+            //
+            // btnEnregistrer
+            //
+            this.btnEnregistrer.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Right)));
+            this.btnEnregistrer.Location = new System.Drawing.Point(538, 355);
+            this.btnEnregistrer.Name = "btnEnregistrer";
+            this.btnEnregistrer.Size = new System.Drawing.Size(120, 32);
+            this.btnEnregistrer.TabIndex = 3;
+            this.btnEnregistrer.Text = "Enregistrer";
+            this.btnEnregistrer.UseVisualStyleBackColor = true;
+            this.btnEnregistrer.Click += new System.EventHandler(this.btnEnregistrer_Click);
+            //
+            // btnAnnuler
+            //
+            this.btnAnnuler.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Right)));
+            this.btnAnnuler.Location = new System.Drawing.Point(668, 355);
+            this.btnAnnuler.Name = "btnAnnuler";
+            this.btnAnnuler.Size = new System.Drawing.Size(90, 32);
+            this.btnAnnuler.TabIndex = 4;
+            this.btnAnnuler.Text = "Annuler";
+            this.btnAnnuler.UseVisualStyleBackColor = true;
+            this.btnAnnuler.Click += new System.EventHandler(this.btnAnnuler_Click);
+            //
+            // btnFermer
+            //
+            this.btnFermer.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Right)));
+            this.btnFermer.DialogResult = System.Windows.Forms.DialogResult.Cancel;
+            this.btnFermer.Location = new System.Drawing.Point(768, 355);
+            this.btnFermer.Name = "btnFermer";
+            this.btnFermer.Size = new System.Drawing.Size(90, 32);
+            this.btnFermer.TabIndex = 5;
+            this.btnFermer.Text = "Fermer";
+            this.btnFermer.UseVisualStyleBackColor = true;
+            this.btnFermer.Click += new System.EventHandler(this.btnFermer_Click);
+            //
+            // frmPrix
+            //
+            this.AutoScaleDimensions = new System.Drawing.SizeF(7F, 15F);
+            this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
+            this.CancelButton = this.btnFermer;
+            this.ClientSize = new System.Drawing.Size(880, 405);
+            this.Controls.Add(this.lblTitre);
+            this.Controls.Add(this.lblInfo);
+            this.Controls.Add(this.dgvPrix);
+            this.Controls.Add(this.btnEnregistrer);
+            this.Controls.Add(this.btnAnnuler);
+            this.Controls.Add(this.btnFermer);
+            this.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.MinimumSize = new System.Drawing.Size(700, 350);
+            this.Name = "frmPrix";
+            this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
+            this.Text = "Modification des prix et des dépenses obligatoires";
+            this.Load += new System.EventHandler(this.frmPrix_Load);
+            ((System.ComponentModel.ISupportInitialize)(this.dgvPrix)).EndInit();
+            this.ResumeLayout(false);
+            this.PerformLayout();
+
+        }
+
+        #endregion
+
+        private System.Windows.Forms.Label lblTitre;
+        private System.Windows.Forms.Label lblInfo;
+        private System.Windows.Forms.DataGridView dgvPrix;
+        private System.Windows.Forms.Button btnEnregistrer;
+        private System.Windows.Forms.Button btnAnnuler;
+        private System.Windows.Forms.Button btnFermer;
+    }
+}
