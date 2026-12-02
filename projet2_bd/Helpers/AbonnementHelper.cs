@@ -6,10 +6,7 @@ namespace WindowsFormsApp1
 
     public static class AbonnementHelper
     {
-        /// <summary>
-        /// Un abonnement est actif s'il a été pris ou renouvelé pendant l'année en cours.
-        /// Ex. : en 2026, sans abonnement ni réabonnement en 2026 =&gt; désabonné.
-        /// </summary>
+
         public static bool EstAbonnementActif(GolfDataContext db, string idAbonnement)
         {
             int annee = DateTime.Today.Year;
