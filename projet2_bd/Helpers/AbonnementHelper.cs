@@ -3,10 +3,7 @@ using System.Linq;
 
 namespace WindowsFormsApp1
 {
-    /// <summary>
-    /// Partagé : utilisé par l'inscription d'une partie (C) et d'une dépense (A).
-    /// (Owned by Person B — keep this signature if you rewrite it.)
-    /// </summary>
+
     public static class AbonnementHelper
     {
         /// <summary>

@@ -39,18 +39,18 @@
             // lblTitre
             // 
             this.lblTitre.Font = new System.Drawing.Font("Segoe UI", 18F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lblTitre.Location = new System.Drawing.Point(20, 20);
+            this.lblTitre.Location = new System.Drawing.Point(37, 43);
             this.lblTitre.Name = "lblTitre";
-            this.lblTitre.Size = new System.Drawing.Size(340, 57);
+            this.lblTitre.Size = new System.Drawing.Size(631, 85);
             this.lblTitre.TabIndex = 0;
             this.lblTitre.Text = "Clubs de golf";
             this.lblTitre.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
             // 
             // btnPrix
             // 
-            this.btnPrix.Location = new System.Drawing.Point(60, 80);
+            this.btnPrix.Location = new System.Drawing.Point(111, 171);
             this.btnPrix.Name = "btnPrix";
-            this.btnPrix.Size = new System.Drawing.Size(260, 40);
+            this.btnPrix.Size = new System.Drawing.Size(483, 85);
             this.btnPrix.TabIndex = 1;
             this.btnPrix.Text = "Modifier les prix et dépenses";
             this.btnPrix.UseVisualStyleBackColor = true;
@@ -58,9 +58,9 @@
             // 
             // btnPartie
             // 
-            this.btnPartie.Location = new System.Drawing.Point(60, 130);
+            this.btnPartie.Location = new System.Drawing.Point(111, 277);
             this.btnPartie.Name = "btnPartie";
-            this.btnPartie.Size = new System.Drawing.Size(260, 40);
+            this.btnPartie.Size = new System.Drawing.Size(483, 85);
             this.btnPartie.TabIndex = 2;
             this.btnPartie.Text = "Inscrire une partie jouée";
             this.btnPartie.UseVisualStyleBackColor = true;
@@ -68,9 +68,9 @@
             // 
             // btnRapports
             // 
-            this.btnRapports.Location = new System.Drawing.Point(60, 180);
+            this.btnRapports.Location = new System.Drawing.Point(111, 384);
             this.btnRapports.Name = "btnRapports";
-            this.btnRapports.Size = new System.Drawing.Size(260, 40);
+            this.btnRapports.Size = new System.Drawing.Size(483, 85);
             this.btnRapports.TabIndex = 3;
             this.btnRapports.Text = "Rapports";
             this.btnRapports.UseVisualStyleBackColor = true;
@@ -78,9 +78,9 @@
             // 
             // btnStatistiques
             // 
-            this.btnStatistiques.Location = new System.Drawing.Point(60, 230);
+            this.btnStatistiques.Location = new System.Drawing.Point(111, 491);
             this.btnStatistiques.Name = "btnStatistiques";
-            this.btnStatistiques.Size = new System.Drawing.Size(260, 40);
+            this.btnStatistiques.Size = new System.Drawing.Size(483, 85);
             this.btnStatistiques.TabIndex = 4;
             this.btnStatistiques.Text = "Statistiques";
             this.btnStatistiques.UseVisualStyleBackColor = true;
@@ -88,9 +88,9 @@
             // 
             // btnQuitter
             // 
-            this.btnQuitter.Location = new System.Drawing.Point(60, 295);
+            this.btnQuitter.Location = new System.Drawing.Point(111, 629);
             this.btnQuitter.Name = "btnQuitter";
-            this.btnQuitter.Size = new System.Drawing.Size(260, 36);
+            this.btnQuitter.Size = new System.Drawing.Size(483, 77);
             this.btnQuitter.TabIndex = 5;
             this.btnQuitter.Text = "Quitter";
             this.btnQuitter.UseVisualStyleBackColor = true;
@@ -100,7 +100,7 @@
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(13F, 32F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.ClientSize = new System.Drawing.Size(380, 351);
+            this.ClientSize = new System.Drawing.Size(706, 757);
             this.Controls.Add(this.lblTitre);
             this.Controls.Add(this.btnPrix);
             this.Controls.Add(this.btnPartie);

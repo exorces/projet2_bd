@@ -66,12 +66,18 @@
             this.lvPartieAnneeCol4 = ((System.Windows.Forms.ColumnHeader)(new System.Windows.Forms.ColumnHeader()));
             this.label1 = new System.Windows.Forms.Label();
             this.tabControl1.SuspendLayout();
+            this.tabPage1.SuspendLayout();
+            this.tabPage2.SuspendLayout();
+            this.tabPage3.SuspendLayout();
+            this.tabPage4.SuspendLayout();
+            this.tabPage5.SuspendLayout();
+            this.tabPage6.SuspendLayout();
             this.SuspendLayout();
             // 
             // tabControl1
             // 
-            this.tabControl1.Anchor = ((System.Windows.Forms.AnchorStyles)((((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Bottom)
-            | System.Windows.Forms.AnchorStyles.Left)
+            this.tabControl1.Anchor = ((System.Windows.Forms.AnchorStyles)((((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Bottom) 
+            | System.Windows.Forms.AnchorStyles.Left) 
             | System.Windows.Forms.AnchorStyles.Right)));
             this.tabControl1.Controls.Add(this.tabPage1);
             this.tabControl1.Controls.Add(this.tabPage2);
@@ -83,16 +89,16 @@
             this.tabControl1.Location = new System.Drawing.Point(12, 123);
             this.tabControl1.Name = "tabControl1";
             this.tabControl1.SelectedIndex = 0;
-            this.tabControl1.Size = new System.Drawing.Size(1454, 551);
+            this.tabControl1.Size = new System.Drawing.Size(1486, 551);
             this.tabControl1.TabIndex = 0;
             // 
             // tabPage1
             // 
             this.tabPage1.Controls.Add(this.lvDepEmploye);
-            this.tabPage1.Location = new System.Drawing.Point(8, 46);
+            this.tabPage1.Location = new System.Drawing.Point(8, 39);
             this.tabPage1.Name = "tabPage1";
             this.tabPage1.Padding = new System.Windows.Forms.Padding(3);
-            this.tabPage1.Size = new System.Drawing.Size(1438, 497);
+            this.tabPage1.Size = new System.Drawing.Size(1470, 504);
             this.tabPage1.TabIndex = 0;
             this.tabPage1.Text = "Dépenses par employé";
             this.tabPage1.UseVisualStyleBackColor = true;
@@ -100,7 +106,10 @@
             // lvDepEmploye
             // 
             this.lvDepEmploye.Columns.AddRange(new System.Windows.Forms.ColumnHeader[] {
-            this.lvDepEmployeCol1, this.lvDepEmployeCol2, this.lvDepEmployeCol3, this.lvDepEmployeCol4});
+            this.lvDepEmployeCol1,
+            this.lvDepEmployeCol2,
+            this.lvDepEmployeCol3,
+            this.lvDepEmployeCol4});
             this.lvDepEmploye.Dock = System.Windows.Forms.DockStyle.Fill;
             this.lvDepEmploye.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.lvDepEmploye.FullRowSelect = true;
@@ -109,7 +118,7 @@
             this.lvDepEmploye.HideSelection = false;
             this.lvDepEmploye.Location = new System.Drawing.Point(3, 3);
             this.lvDepEmploye.Name = "lvDepEmploye";
-            this.lvDepEmploye.Size = new System.Drawing.Size(1432, 491);
+            this.lvDepEmploye.Size = new System.Drawing.Size(1464, 498);
             this.lvDepEmploye.TabIndex = 0;
             this.lvDepEmploye.UseCompatibleStateImageBehavior = false;
             this.lvDepEmploye.View = System.Windows.Forms.View.Details;
@@ -135,15 +144,14 @@
             // 
             this.lvDepEmployeCol4.Text = "Abonné principal";
             this.lvDepEmployeCol4.Width = 300;
-
             // 
             // tabPage2
             // 
             this.tabPage2.Controls.Add(this.lvDepAbonnement);
-            this.tabPage2.Location = new System.Drawing.Point(8, 46);
+            this.tabPage2.Location = new System.Drawing.Point(8, 39);
             this.tabPage2.Name = "tabPage2";
             this.tabPage2.Padding = new System.Windows.Forms.Padding(3);
-            this.tabPage2.Size = new System.Drawing.Size(1438, 497);
+            this.tabPage2.Size = new System.Drawing.Size(1438, 504);
             this.tabPage2.TabIndex = 1;
             this.tabPage2.Text = "Dépenses par abonnement";
             this.tabPage2.UseVisualStyleBackColor = true;
@@ -151,7 +159,10 @@
             // lvDepAbonnement
             // 
             this.lvDepAbonnement.Columns.AddRange(new System.Windows.Forms.ColumnHeader[] {
-            this.lvDepAbonnementCol1, this.lvDepAbonnementCol2, this.lvDepAbonnementCol3, this.lvDepAbonnementCol4});
+            this.lvDepAbonnementCol1,
+            this.lvDepAbonnementCol2,
+            this.lvDepAbonnementCol3,
+            this.lvDepAbonnementCol4});
             this.lvDepAbonnement.Dock = System.Windows.Forms.DockStyle.Fill;
             this.lvDepAbonnement.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.lvDepAbonnement.FullRowSelect = true;
@@ -160,7 +171,7 @@
             this.lvDepAbonnement.HideSelection = false;
             this.lvDepAbonnement.Location = new System.Drawing.Point(3, 3);
             this.lvDepAbonnement.Name = "lvDepAbonnement";
-            this.lvDepAbonnement.Size = new System.Drawing.Size(1432, 491);
+            this.lvDepAbonnement.Size = new System.Drawing.Size(1432, 498);
             this.lvDepAbonnement.TabIndex = 0;
             this.lvDepAbonnement.UseCompatibleStateImageBehavior = false;
             this.lvDepAbonnement.View = System.Windows.Forms.View.Details;
@@ -186,15 +197,14 @@
             // 
             this.lvDepAbonnementCol4.Text = "Employé";
             this.lvDepAbonnementCol4.Width = 300;
-
             // 
             // tabPage3
             // 
             this.tabPage3.Controls.Add(this.lvDepAnnee);
-            this.tabPage3.Location = new System.Drawing.Point(8, 46);
+            this.tabPage3.Location = new System.Drawing.Point(8, 39);
             this.tabPage3.Name = "tabPage3";
             this.tabPage3.Padding = new System.Windows.Forms.Padding(3);
-            this.tabPage3.Size = new System.Drawing.Size(1438, 497);
+            this.tabPage3.Size = new System.Drawing.Size(1438, 504);
             this.tabPage3.TabIndex = 2;
             this.tabPage3.Text = "Dépenses par année";
             this.tabPage3.UseVisualStyleBackColor = true;
@@ -202,7 +212,11 @@
             // lvDepAnnee
             // 
             this.lvDepAnnee.Columns.AddRange(new System.Windows.Forms.ColumnHeader[] {
-            this.lvDepAnneeCol1, this.lvDepAnneeCol2, this.lvDepAnneeCol3, this.lvDepAnneeCol4, this.lvDepAnneeCol5});
+            this.lvDepAnneeCol1,
+            this.lvDepAnneeCol2,
+            this.lvDepAnneeCol3,
+            this.lvDepAnneeCol4,
+            this.lvDepAnneeCol5});
             this.lvDepAnnee.Dock = System.Windows.Forms.DockStyle.Fill;
             this.lvDepAnnee.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.lvDepAnnee.FullRowSelect = true;
@@ -211,7 +225,7 @@
             this.lvDepAnnee.HideSelection = false;
             this.lvDepAnnee.Location = new System.Drawing.Point(3, 3);
             this.lvDepAnnee.Name = "lvDepAnnee";
-            this.lvDepAnnee.Size = new System.Drawing.Size(1432, 491);
+            this.lvDepAnnee.Size = new System.Drawing.Size(1432, 498);
             this.lvDepAnnee.TabIndex = 0;
             this.lvDepAnnee.UseCompatibleStateImageBehavior = false;
             this.lvDepAnnee.View = System.Windows.Forms.View.Details;
@@ -242,15 +256,14 @@
             // 
             this.lvDepAnneeCol5.Text = "Employé";
             this.lvDepAnneeCol5.Width = 300;
-
             // 
             // tabPage4
             // 
             this.tabPage4.Controls.Add(this.lvPartieTerrain);
-            this.tabPage4.Location = new System.Drawing.Point(8, 46);
+            this.tabPage4.Location = new System.Drawing.Point(8, 39);
             this.tabPage4.Name = "tabPage4";
             this.tabPage4.Padding = new System.Windows.Forms.Padding(3);
-            this.tabPage4.Size = new System.Drawing.Size(1438, 497);
+            this.tabPage4.Size = new System.Drawing.Size(1438, 504);
             this.tabPage4.TabIndex = 3;
             this.tabPage4.Text = "Parties par terrain";
             this.tabPage4.UseVisualStyleBackColor = true;
@@ -258,7 +271,9 @@
             // lvPartieTerrain
             // 
             this.lvPartieTerrain.Columns.AddRange(new System.Windows.Forms.ColumnHeader[] {
-            this.lvPartieTerrainCol1, this.lvPartieTerrainCol2, this.lvPartieTerrainCol3});
+            this.lvPartieTerrainCol1,
+            this.lvPartieTerrainCol2,
+            this.lvPartieTerrainCol3});
             this.lvPartieTerrain.Dock = System.Windows.Forms.DockStyle.Fill;
             this.lvPartieTerrain.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.lvPartieTerrain.FullRowSelect = true;
@@ -267,7 +282,7 @@
             this.lvPartieTerrain.HideSelection = false;
             this.lvPartieTerrain.Location = new System.Drawing.Point(3, 3);
             this.lvPartieTerrain.Name = "lvPartieTerrain";
-            this.lvPartieTerrain.Size = new System.Drawing.Size(1432, 491);
+            this.lvPartieTerrain.Size = new System.Drawing.Size(1432, 498);
             this.lvPartieTerrain.TabIndex = 0;
             this.lvPartieTerrain.UseCompatibleStateImageBehavior = false;
             this.lvPartieTerrain.View = System.Windows.Forms.View.Details;
@@ -288,15 +303,14 @@
             this.lvPartieTerrainCol3.Text = "Pointage";
             this.lvPartieTerrainCol3.TextAlign = System.Windows.Forms.HorizontalAlignment.Right;
             this.lvPartieTerrainCol3.Width = 300;
-
             // 
             // tabPage5
             // 
             this.tabPage5.Controls.Add(this.lvPartieAbonnement);
-            this.tabPage5.Location = new System.Drawing.Point(8, 46);
+            this.tabPage5.Location = new System.Drawing.Point(8, 39);
             this.tabPage5.Name = "tabPage5";
             this.tabPage5.Padding = new System.Windows.Forms.Padding(3);
-            this.tabPage5.Size = new System.Drawing.Size(1438, 497);
+            this.tabPage5.Size = new System.Drawing.Size(1438, 504);
             this.tabPage5.TabIndex = 4;
             this.tabPage5.Text = "Parties par abonnement";
             this.tabPage5.UseVisualStyleBackColor = true;
@@ -304,7 +318,9 @@
             // lvPartieAbonnement
             // 
             this.lvPartieAbonnement.Columns.AddRange(new System.Windows.Forms.ColumnHeader[] {
-            this.lvPartieAbonnementCol1, this.lvPartieAbonnementCol2, this.lvPartieAbonnementCol3});
+            this.lvPartieAbonnementCol1,
+            this.lvPartieAbonnementCol2,
+            this.lvPartieAbonnementCol3});
             this.lvPartieAbonnement.Dock = System.Windows.Forms.DockStyle.Fill;
             this.lvPartieAbonnement.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.lvPartieAbonnement.FullRowSelect = true;
@@ -313,7 +329,7 @@
             this.lvPartieAbonnement.HideSelection = false;
             this.lvPartieAbonnement.Location = new System.Drawing.Point(3, 3);
             this.lvPartieAbonnement.Name = "lvPartieAbonnement";
-            this.lvPartieAbonnement.Size = new System.Drawing.Size(1432, 491);
+            this.lvPartieAbonnement.Size = new System.Drawing.Size(1432, 498);
             this.lvPartieAbonnement.TabIndex = 0;
             this.lvPartieAbonnement.UseCompatibleStateImageBehavior = false;
             this.lvPartieAbonnement.View = System.Windows.Forms.View.Details;
@@ -334,15 +350,14 @@
             this.lvPartieAbonnementCol3.Text = "Pointage";
             this.lvPartieAbonnementCol3.TextAlign = System.Windows.Forms.HorizontalAlignment.Right;
             this.lvPartieAbonnementCol3.Width = 300;
-
             // 
             // tabPage6
             // 
             this.tabPage6.Controls.Add(this.lvPartieAnnee);
-            this.tabPage6.Location = new System.Drawing.Point(8, 46);
+            this.tabPage6.Location = new System.Drawing.Point(8, 39);
             this.tabPage6.Name = "tabPage6";
             this.tabPage6.Padding = new System.Windows.Forms.Padding(3);
-            this.tabPage6.Size = new System.Drawing.Size(1438, 497);
+            this.tabPage6.Size = new System.Drawing.Size(1438, 504);
             this.tabPage6.TabIndex = 5;
             this.tabPage6.Text = "Parties par année";
             this.tabPage6.UseVisualStyleBackColor = true;
@@ -350,7 +365,10 @@
             // lvPartieAnnee
             // 
             this.lvPartieAnnee.Columns.AddRange(new System.Windows.Forms.ColumnHeader[] {
-            this.lvPartieAnneeCol1, this.lvPartieAnneeCol2, this.lvPartieAnneeCol3, this.lvPartieAnneeCol4});
+            this.lvPartieAnneeCol1,
+            this.lvPartieAnneeCol2,
+            this.lvPartieAnneeCol3,
+            this.lvPartieAnneeCol4});
             this.lvPartieAnnee.Dock = System.Windows.Forms.DockStyle.Fill;
             this.lvPartieAnnee.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.lvPartieAnnee.FullRowSelect = true;
@@ -359,7 +377,7 @@
             this.lvPartieAnnee.HideSelection = false;
             this.lvPartieAnnee.Location = new System.Drawing.Point(3, 3);
             this.lvPartieAnnee.Name = "lvPartieAnnee";
-            this.lvPartieAnnee.Size = new System.Drawing.Size(1432, 491);
+            this.lvPartieAnnee.Size = new System.Drawing.Size(1432, 498);
             this.lvPartieAnnee.TabIndex = 0;
             this.lvPartieAnnee.UseCompatibleStateImageBehavior = false;
             this.lvPartieAnnee.View = System.Windows.Forms.View.Details;
@@ -400,7 +418,7 @@
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(12F, 25F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.ClientSize = new System.Drawing.Size(1482, 697);
+            this.ClientSize = new System.Drawing.Size(1514, 697);
             this.Controls.Add(this.label1);
             this.Controls.Add(this.tabControl1);
             this.Name = "frmRapports";
@@ -408,6 +426,12 @@
             this.Text = "Rapports";
             this.Load += new System.EventHandler(this.frmRapports_Load);
             this.tabControl1.ResumeLayout(false);
+            this.tabPage1.ResumeLayout(false);
+            this.tabPage2.ResumeLayout(false);
+            this.tabPage3.ResumeLayout(false);
+            this.tabPage4.ResumeLayout(false);
+            this.tabPage5.ResumeLayout(false);
+            this.tabPage6.ResumeLayout(false);
             this.ResumeLayout(false);
             this.PerformLayout();
 

@@ -49,7 +49,7 @@
             // 
             this.lblTitre.AutoSize = true;
             this.lblTitre.Font = new System.Drawing.Font("Segoe UI", 16F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lblTitre.Location = new System.Drawing.Point(20, 15);
+            this.lblTitre.Location = new System.Drawing.Point(37, 32);
             this.lblTitre.Name = "lblTitre";
             this.lblTitre.Size = new System.Drawing.Size(548, 59);
             this.lblTitre.TabIndex = 0;
@@ -58,7 +58,7 @@
             // lblAbonnement
             // 
             this.lblAbonnement.AutoSize = true;
-            this.lblAbonnement.Location = new System.Drawing.Point(22, 70);
+            this.lblAbonnement.Location = new System.Drawing.Point(41, 149);
             this.lblAbonnement.Name = "lblAbonnement";
             this.lblAbonnement.Size = new System.Drawing.Size(208, 32);
             this.lblAbonnement.TabIndex = 1;
@@ -68,9 +68,9 @@
             // 
             this.cboAbonnement.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
             this.cboAbonnement.FormattingEnabled = true;
-            this.cboAbonnement.Location = new System.Drawing.Point(150, 67);
+            this.cboAbonnement.Location = new System.Drawing.Point(279, 143);
             this.cboAbonnement.Name = "cboAbonnement";
-            this.cboAbonnement.Size = new System.Drawing.Size(330, 40);
+            this.cboAbonnement.Size = new System.Drawing.Size(613, 40);
             this.cboAbonnement.TabIndex = 2;
             this.cboAbonnement.SelectedIndexChanged += new System.EventHandler(this.cboAbonnement_SelectedIndexChanged);
             // 
@@ -78,7 +78,7 @@
             // 
             this.lblStatut.AutoSize = true;
             this.lblStatut.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lblStatut.Location = new System.Drawing.Point(147, 96);
+            this.lblStatut.Location = new System.Drawing.Point(273, 205);
             this.lblStatut.Name = "lblStatut";
             this.lblStatut.Size = new System.Drawing.Size(0, 32);
             this.lblStatut.TabIndex = 3;
@@ -86,7 +86,7 @@
             // lblTerrain
             // 
             this.lblTerrain.AutoSize = true;
-            this.lblTerrain.Location = new System.Drawing.Point(22, 128);
+            this.lblTerrain.Location = new System.Drawing.Point(41, 273);
             this.lblTerrain.Name = "lblTerrain";
             this.lblTerrain.Size = new System.Drawing.Size(98, 32);
             this.lblTerrain.TabIndex = 4;
@@ -96,16 +96,16 @@
             // 
             this.cboTerrain.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
             this.cboTerrain.FormattingEnabled = true;
-            this.cboTerrain.Location = new System.Drawing.Point(150, 125);
+            this.cboTerrain.Location = new System.Drawing.Point(279, 267);
             this.cboTerrain.Name = "cboTerrain";
-            this.cboTerrain.Size = new System.Drawing.Size(330, 40);
+            this.cboTerrain.Size = new System.Drawing.Size(613, 40);
             this.cboTerrain.TabIndex = 5;
             this.cboTerrain.SelectedIndexChanged += new System.EventHandler(this.cboTerrain_SelectedIndexChanged);
             // 
             // lblPointage
             // 
             this.lblPointage.AutoSize = true;
-            this.lblPointage.Location = new System.Drawing.Point(22, 166);
+            this.lblPointage.Location = new System.Drawing.Point(41, 354);
             this.lblPointage.Name = "lblPointage";
             this.lblPointage.Size = new System.Drawing.Size(119, 32);
             this.lblPointage.TabIndex = 6;
@@ -113,7 +113,7 @@
             // 
             // nudPointage
             // 
-            this.nudPointage.Location = new System.Drawing.Point(150, 164);
+            this.nudPointage.Location = new System.Drawing.Point(279, 350);
             this.nudPointage.Maximum = new decimal(new int[] {
             180,
             0,
@@ -125,7 +125,7 @@
             0,
             0});
             this.nudPointage.Name = "nudPointage";
-            this.nudPointage.Size = new System.Drawing.Size(90, 39);
+            this.nudPointage.Size = new System.Drawing.Size(167, 39);
             this.nudPointage.TabIndex = 7;
             this.nudPointage.TextAlign = System.Windows.Forms.HorizontalAlignment.Right;
             this.nudPointage.Value = new decimal(new int[] {
@@ -137,7 +137,7 @@
             // lblRemarque
             // 
             this.lblRemarque.AutoSize = true;
-            this.lblRemarque.Location = new System.Drawing.Point(22, 204);
+            this.lblRemarque.Location = new System.Drawing.Point(41, 435);
             this.lblRemarque.Name = "lblRemarque";
             this.lblRemarque.Size = new System.Drawing.Size(134, 32);
             this.lblRemarque.TabIndex = 8;
@@ -145,18 +145,18 @@
             // 
             // txtRemarque
             // 
-            this.txtRemarque.Location = new System.Drawing.Point(150, 201);
+            this.txtRemarque.Location = new System.Drawing.Point(279, 429);
             this.txtRemarque.MaxLength = 255;
             this.txtRemarque.Multiline = true;
             this.txtRemarque.Name = "txtRemarque";
             this.txtRemarque.ScrollBars = System.Windows.Forms.ScrollBars.Vertical;
-            this.txtRemarque.Size = new System.Drawing.Size(330, 70);
+            this.txtRemarque.Size = new System.Drawing.Size(613, 149);
             this.txtRemarque.TabIndex = 9;
             // 
             // lblDateTitre
             // 
             this.lblDateTitre.AutoSize = true;
-            this.lblDateTitre.Location = new System.Drawing.Point(22, 287);
+            this.lblDateTitre.Location = new System.Drawing.Point(41, 612);
             this.lblDateTitre.Name = "lblDateTitre";
             this.lblDateTitre.Size = new System.Drawing.Size(203, 32);
             this.lblDateTitre.TabIndex = 10;
@@ -166,16 +166,16 @@
             // 
             this.lblDate.AutoSize = true;
             this.lblDate.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lblDate.Location = new System.Drawing.Point(147, 287);
+            this.lblDate.Location = new System.Drawing.Point(273, 612);
             this.lblDate.Name = "lblDate";
             this.lblDate.Size = new System.Drawing.Size(0, 32);
             this.lblDate.TabIndex = 11;
             // 
             // btnInscrire
             // 
-            this.btnInscrire.Location = new System.Drawing.Point(250, 325);
+            this.btnInscrire.Location = new System.Drawing.Point(464, 693);
             this.btnInscrire.Name = "btnInscrire";
-            this.btnInscrire.Size = new System.Drawing.Size(130, 32);
+            this.btnInscrire.Size = new System.Drawing.Size(241, 68);
             this.btnInscrire.TabIndex = 12;
             this.btnInscrire.Text = "Inscrire la partie";
             this.btnInscrire.UseVisualStyleBackColor = true;
@@ -184,9 +184,9 @@
             // btnFermer
             // 
             this.btnFermer.DialogResult = System.Windows.Forms.DialogResult.Cancel;
-            this.btnFermer.Location = new System.Drawing.Point(390, 325);
+            this.btnFermer.Location = new System.Drawing.Point(724, 693);
             this.btnFermer.Name = "btnFermer";
-            this.btnFermer.Size = new System.Drawing.Size(90, 32);
+            this.btnFermer.Size = new System.Drawing.Size(167, 68);
             this.btnFermer.TabIndex = 13;
             this.btnFermer.Text = "Fermer";
             this.btnFermer.UseVisualStyleBackColor = true;
@@ -198,7 +198,7 @@
             this.AutoScaleDimensions = new System.Drawing.SizeF(13F, 32F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.CancelButton = this.btnFermer;
-            this.ClientSize = new System.Drawing.Size(689, 483);
+            this.ClientSize = new System.Drawing.Size(916, 804);
             this.Controls.Add(this.lblTitre);
             this.Controls.Add(this.lblAbonnement);
             this.Controls.Add(this.cboAbonnement);

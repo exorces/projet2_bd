@@ -94,8 +94,14 @@
     <EmbeddedResource Include="frmPartie.resx">
       <DependentUpon>frmPartie.cs</DependentUpon>
     </EmbeddedResource>
+    <EmbeddedResource Include="frmPrix.resx">
+      <DependentUpon>frmPrix.cs</DependentUpon>
+    </EmbeddedResource>
     <EmbeddedResource Include="frmRapports.resx">
       <DependentUpon>frmRapports.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmStatistiques.resx">
+      <DependentUpon>frmStatistiques.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="Properties\Resources.resx">
       <Generator>ResXFileCodeGenerator</Generator>
