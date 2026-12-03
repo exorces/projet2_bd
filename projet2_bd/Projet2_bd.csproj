@@ -49,11 +49,59 @@
     <Reference Include="System.Xml" />
   </ItemGroup>
   <ItemGroup>
+    <Compile Include="frmAjouterEmploye.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmAjouterEmploye.Designer.cs">
+      <DependentUpon>frmAjouterEmploye.cs</DependentUpon>
+    </Compile>
     <Compile Include="frmGestionEmployes.cs">
       <SubType>Form</SubType>
     </Compile>
     <Compile Include="frmGestionEmployes.Designer.cs">
       <DependentUpon>frmGestionEmployes.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmInscriptionDepense.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmInscriptionDepense.Designer.cs">
+      <DependentUpon>frmInscriptionDepense.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmMiseAJourAbonnes.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmMiseAJourAbonnes.Designer.cs">
+      <DependentUpon>frmMiseAJourAbonnes.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmModifierEmploye.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmModifierEmploye.Designer.cs">
+      <DependentUpon>frmModifierEmploye.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmPrixDepenses.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmPrixDepenses.Designer.cs">
+      <DependentUpon>frmPrixDepenses.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmReabonnement.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmReabonnement.Designer.cs">
+      <DependentUpon>frmReabonnement.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmRecuDepense.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmRecuDepense.Designer.cs">
+      <DependentUpon>frmRecuDepense.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmStatistiques.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmStatistiques.Designer.cs">
+      <DependentUpon>frmStatistiques.cs</DependentUpon>
     </Compile>
     <Compile Include="Helpers\AbonnementHelper.cs" />
     <Compile Include="frmAbonnement.cs">
