@@ -49,17 +49,78 @@
     <Reference Include="System.Xml" />
   </ItemGroup>
   <ItemGroup>
+    <Compile Include="frmAjouterEmploye.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmAjouterEmploye.Designer.cs">
+      <DependentUpon>frmAjouterEmploye.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmGestionEmployes.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmGestionEmployes.Designer.cs">
+      <DependentUpon>frmGestionEmployes.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmInscriptionDepense.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmInscriptionDepense.Designer.cs">
+      <DependentUpon>frmInscriptionDepense.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmMiseAJourAbonnes.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmMiseAJourAbonnes.Designer.cs">
+      <DependentUpon>frmMiseAJourAbonnes.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmModifierEmploye.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmModifierEmploye.Designer.cs">
+      <DependentUpon>frmModifierEmploye.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmPrixDepenses.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmPrixDepenses.Designer.cs">
+      <DependentUpon>frmPrixDepenses.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmReabonnement.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmReabonnement.Designer.cs">
+      <DependentUpon>frmReabonnement.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmRecuDepense.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmRecuDepense.Designer.cs">
+      <DependentUpon>frmRecuDepense.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmStatistiques.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmStatistiques.Designer.cs">
+      <DependentUpon>frmStatistiques.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Helpers\AbonnementHelper.cs" />
     <Compile Include="frmAbonnement.cs">
       <SubType>Form</SubType>
     </Compile>
     <Compile Include="frmAbonnement.Designer.cs">
       <DependentUpon>frmAbonnement.cs</DependentUpon>
     </Compile>
-    <Compile Include="Form1.cs">
+    <Compile Include="frmPartie.cs">
       <SubType>Form</SubType>
     </Compile>
-    <Compile Include="Form1.Designer.cs">
-      <DependentUpon>Form1.cs</DependentUpon>
+    <Compile Include="frmPartie.Designer.cs">
+      <DependentUpon>frmPartie.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmRapports.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmRapports.Designer.cs">
+      <DependentUpon>frmRapports.cs</DependentUpon>
     </Compile>
     <Compile Include="LaBase.cs">
       <DependentUpon>LaBase.dbml</DependentUpon>
@@ -81,13 +142,17 @@
     <Compile Include="menu.Designer.cs">
       <DependentUpon>menu.cs</DependentUpon>
     </Compile>
+    <Compile Include="Helpers\PrixHelper.cs" />
     <Compile Include="Program.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
-    <EmbeddedResource Include="Form1.resx">
-      <DependentUpon>Form1.cs</DependentUpon>
-    </EmbeddedResource>
     <EmbeddedResource Include="frmAbonnement.resx">
       <DependentUpon>frmAbonnement.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmPartie.resx">
+      <DependentUpon>frmPartie.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmRapports.resx">
+      <DependentUpon>frmRapports.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="login.resx">
       <DependentUpon>login.cs</DependentUpon>
