@@ -59,7 +59,7 @@
             this.tableLayoutPanel1.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Percent, 50F));
             this.tableLayoutPanel1.RowStyles.Add(new System.Windows.Forms.RowStyle());
             this.tableLayoutPanel1.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Percent, 50F));
-            this.tableLayoutPanel1.Size = new System.Drawing.Size(784, 461);
+            this.tableLayoutPanel1.Size = new System.Drawing.Size(984, 461);
             this.tableLayoutPanel1.TabIndex = 5;
             // 
             // panel1
@@ -72,7 +72,7 @@
             this.panel1.Controls.Add(this.tbxMdP);
             this.panel1.Controls.Add(this.label2);
             this.panel1.Controls.Add(this.tbxNoEmploye);
-            this.panel1.Location = new System.Drawing.Point(208, 40);
+            this.panel1.Location = new System.Drawing.Point(308, 40);
             this.panel1.Name = "panel1";
             this.panel1.Size = new System.Drawing.Size(367, 381);
             this.panel1.TabIndex = 5;
@@ -156,7 +156,7 @@
             this.label3.ForeColor = System.Drawing.Color.DarkGray;
             this.label3.Location = new System.Drawing.Point(3, 0);
             this.label3.Name = "label3";
-            this.label3.Size = new System.Drawing.Size(199, 37);
+            this.label3.Size = new System.Drawing.Size(299, 37);
             this.label3.TabIndex = 6;
             this.label3.Text = "OmniGolf";
             this.label3.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
@@ -168,7 +168,7 @@
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.BackgroundImage = ((System.Drawing.Image)(resources.GetObject("$this.BackgroundImage")));
             this.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Stretch;
-            this.ClientSize = new System.Drawing.Size(784, 461);
+            this.ClientSize = new System.Drawing.Size(984, 461);
             this.Controls.Add(this.tableLayoutPanel1);
             this.Name = "login";
             this.Text = "Login";
