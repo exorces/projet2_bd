@@ -7,7 +7,7 @@ namespace WindowsFormsApp1
     public static class PrixHelper
     {
    
-        public static PrixDepensesAbonnement GetPrixCourant(GolfDataContext db, int noTypeAbonnement, int annee)
+        public static PrixDepensesAbonnement GetPrixCourant(LaBaseDataContext db, int noTypeAbonnement, int annee)
         {
             return (from p in db.PrixDepensesAbonnements
                     where p.NoTypeAbonnement == noTypeAbonnement && p.Annee <= annee
@@ -15,12 +15,12 @@ namespace WindowsFormsApp1
                     select p).FirstOrDefault();
         }
 
-        public static PrixDepensesAbonnement GetPrixCourant(GolfDataContext db, int noTypeAbonnement)
+        public static PrixDepensesAbonnement GetPrixCourant(LaBaseDataContext db, int noTypeAbonnement)
         {
             return GetPrixCourant(db, noTypeAbonnement, DateTime.Today.Year);
         }
 
-        public static bool PrixModifiablesCetteAnnee(GolfDataContext db)
+        public static bool PrixModifiablesCetteAnnee(LaBaseDataContext db)
         {
             int annee = DateTime.Today.Year;
             return !db.PrixDepensesAbonnements.Any(p => p.Annee == annee);

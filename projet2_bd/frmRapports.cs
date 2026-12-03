@@ -47,7 +47,7 @@ namespace WindowsFormsApp1
 
             try
             {
-                using (GolfDataContext db = new GolfDataContext())
+                using (LaBaseDataContext db = new LaBaseDataContext())
                 {
                     depenses = (from d in db.Depenses
                                 join s in db.Services on d.NoService equals s.No

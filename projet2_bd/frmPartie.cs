@@ -43,7 +43,7 @@ namespace WindowsFormsApp1
         {
             try
             {
-                using (GolfDataContext db = new GolfDataContext())
+                using (LaBaseDataContext db = new LaBaseDataContext())
                 {
                     List<ItemAbonnement> abonnements =
                         (from a in db.Abonnements
@@ -91,7 +91,7 @@ namespace WindowsFormsApp1
 
             try
             {
-                using (GolfDataContext db = new GolfDataContext())
+                using (LaBaseDataContext db = new LaBaseDataContext())
                 {
                     if (AbonnementHelper.EstAbonnementActif(db, abo.Id))
                     {
@@ -153,7 +153,7 @@ namespace WindowsFormsApp1
 
             try
             {
-                using (GolfDataContext db = new GolfDataContext())
+                using (LaBaseDataContext db = new LaBaseDataContext())
                 {
                     db.Connection.Open();
                     using (var transaction = db.Connection.BeginTransaction())

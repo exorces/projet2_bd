@@ -49,6 +49,7 @@
     <Reference Include="System.Xml" />
   </ItemGroup>
   <ItemGroup>
+    <Compile Include="Helpers\AbonnementHelper.cs" />
     <Compile Include="frmAbonnement.cs">
       <SubType>Form</SubType>
     </Compile>
@@ -60,6 +61,18 @@
     </Compile>
     <Compile Include="Form1.Designer.cs">
       <DependentUpon>Form1.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmPartie.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmPartie.Designer.cs">
+      <DependentUpon>frmPartie.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmRapports.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmRapports.Designer.cs">
+      <DependentUpon>frmRapports.cs</DependentUpon>
     </Compile>
     <Compile Include="LaBase.cs">
       <DependentUpon>LaBase.dbml</DependentUpon>
@@ -81,6 +94,7 @@
     <Compile Include="menu.Designer.cs">
       <DependentUpon>menu.cs</DependentUpon>
     </Compile>
+    <Compile Include="Helpers\PrixHelper.cs" />
     <Compile Include="Program.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
     <EmbeddedResource Include="Form1.resx">
@@ -88,6 +102,12 @@
     </EmbeddedResource>
     <EmbeddedResource Include="frmAbonnement.resx">
       <DependentUpon>frmAbonnement.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmPartie.resx">
+      <DependentUpon>frmPartie.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmRapports.resx">
+      <DependentUpon>frmRapports.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="login.resx">
       <DependentUpon>login.cs</DependentUpon>

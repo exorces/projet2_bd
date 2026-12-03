@@ -7,7 +7,7 @@ namespace WindowsFormsApp1
     public static class AbonnementHelper
     {
 
-        public static bool EstAbonnementActif(GolfDataContext db, string idAbonnement)
+        public static bool EstAbonnementActif(LaBaseDataContext db, string idAbonnement)
         {
             int annee = DateTime.Today.Year;
 
