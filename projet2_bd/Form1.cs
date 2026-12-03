@@ -10,11 +10,26 @@ using System.Windows.Forms;
 
 namespace WindowsFormsApp1
 {
+    
     public partial class Form1 : Form
     {
+        frmAbonnement frmAbonne = new frmAbonnement();
         public Form1()
         {
             InitializeComponent();
+        }
+
+        private void Form1_Load(object sender, EventArgs e)
+        {
+
+        }
+
+        private void toolStripMenuItem1_Click(object sender, EventArgs e)
+        {
+            this.Hide();
+            frmAbonne.ShowDialog();
+            this.Show();
+
         }
     }
 }
