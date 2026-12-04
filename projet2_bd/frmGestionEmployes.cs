@@ -12,9 +12,22 @@ namespace WindowsFormsApp1
 {
     public partial class frmGestionEmployes : Form
     {
+
+        private Employe employeConnecte;
+
         public frmGestionEmployes()
         {
             InitializeComponent();
+        }
+
+        public frmGestionEmployes(Employe employe) : this()
+        {
+            this.employeConnecte = employe;
+        }
+
+        private void frmGestionEmployes_Load(object sender, EventArgs e)
+        {
+
         }
     }
 }

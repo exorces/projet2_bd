@@ -1,4 +1,5 @@
 ﻿using System;
+using System.Drawing;
 using System.Windows.Forms;
 
 namespace WindowsFormsApp1
@@ -26,6 +27,11 @@ namespace WindowsFormsApp1
                 : $"Type #{employeConnecte.NoTypeEmploye}";
 
             this.Text = $"OmniGolf — Menu Principal | {employeConnecte.Prenom} {employeConnecte.Nom} ({descriptionRole})";
+
+            lblUtilisateur.Text = $"Connecté : {employeConnecte.Prenom} {employeConnecte.Nom} — {descriptionRole}";
+
+            panel1.BackColor = Color.FromArgb(120, 0, 0, 0);
+            panel2.BackColor = Color.FromArgb(120, 0, 0, 0);
 
             ConfigurerAccesParRole(employeConnecte.NoTypeEmploye);
         }
@@ -79,7 +85,7 @@ namespace WindowsFormsApp1
         private void btnGestionEmployes_Click(object sender, EventArgs e)
         {
             this.Hide();
-            using (frmGestionEmployes frm = new frmGestionEmployes())
+            using (frmGestionEmployes frm = new frmGestionEmployes(employeConnecte))
             {
                 frm.ShowDialog();
             }

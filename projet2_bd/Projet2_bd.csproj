@@ -148,6 +148,9 @@
     <EmbeddedResource Include="frmAbonnement.resx">
       <DependentUpon>frmAbonnement.cs</DependentUpon>
     </EmbeddedResource>
+    <EmbeddedResource Include="frmGestionEmployes.resx">
+      <DependentUpon>frmGestionEmployes.cs</DependentUpon>
+    </EmbeddedResource>
     <EmbeddedResource Include="frmPartie.resx">
       <DependentUpon>frmPartie.cs</DependentUpon>
     </EmbeddedResource>
