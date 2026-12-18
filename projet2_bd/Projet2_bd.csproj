@@ -49,6 +49,11 @@
     <Reference Include="System.Xml" />
   </ItemGroup>
   <ItemGroup>
+    <Compile Include="BDB56P2BKGDataSet.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>BDB56P2BKGDataSet.xsd</DependentUpon>
+    </Compile>
     <Compile Include="frmAjouterEmploye.cs">
       <SubType>Form</SubType>
     </Compile>
@@ -148,6 +153,9 @@
     <EmbeddedResource Include="frmAbonnement.resx">
       <DependentUpon>frmAbonnement.cs</DependentUpon>
     </EmbeddedResource>
+    <EmbeddedResource Include="frmAjouterEmploye.resx">
+      <DependentUpon>frmAjouterEmploye.cs</DependentUpon>
+    </EmbeddedResource>
     <EmbeddedResource Include="frmGestionEmployes.resx">
       <DependentUpon>frmGestionEmployes.cs</DependentUpon>
     </EmbeddedResource>
@@ -172,6 +180,17 @@
       <AutoGen>True</AutoGen>
       <DependentUpon>Resources.resx</DependentUpon>
     </Compile>
+    <None Include="BDB56P2BKGDataSet.xsc">
+      <DependentUpon>BDB56P2BKGDataSet.xsd</DependentUpon>
+    </None>
+    <None Include="BDB56P2BKGDataSet.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>BDB56P2BKGDataSet.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="BDB56P2BKGDataSet.xss">
+      <DependentUpon>BDB56P2BKGDataSet.xsd</DependentUpon>
+    </None>
     <None Include="LaBase.dbml">
       <Generator>MSLinqToSQLGenerator</Generator>
       <LastGenOutput>LaBase.designer.cs</LastGenOutput>
