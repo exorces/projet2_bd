@@ -67,6 +67,18 @@
     <Compile Include="frmRapports.Designer.cs">
       <DependentUpon>frmRapports.cs</DependentUpon>
     </Compile>
+    <Compile Include="frmPrix.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmPrix.Designer.cs">
+      <DependentUpon>frmPrix.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmStatistiques.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmStatistiques.Designer.cs">
+      <DependentUpon>frmStatistiques.cs</DependentUpon>
+    </Compile>
     <Compile Include="golf.designer.cs">
       <AutoGen>True</AutoGen>
       <DesignTime>True</DesignTime>
