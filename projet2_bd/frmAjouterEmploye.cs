@@ -49,11 +49,13 @@ namespace WindowsFormsApp1
                 if (noEmployeAModifier.HasValue)
                 {
                     Text = "OmniGolf — Modifier un employé";
+                    lblTitre.Text = "Modifier un employé";
                     ChargerInfosEmploye(noEmployeAModifier.Value);
                 }
                 else
                 {
                     Text = "OmniGolf — Ajouter un employé";
+                    lblTitre.Text = "Ajouter un employé";
                     int prochainNo = ds.Employes.Count > 0
                         ? ds.Employes.Max(emp => emp.No) + 1
                         : 1;
@@ -162,6 +164,69 @@ namespace WindowsFormsApp1
                 MessageBox.Show("Le salaire horaire doit être un montant valide supérieur à 0.",
                     "Validation", MessageBoxButtons.OK, MessageBoxIcon.Warning);
                 txtSalaireHoraire.Focus();
+                return;
+            }
+
+            if (salaireHoraire < 17.00m || salaireHoraire > 500.00m)
+            {
+                MessageBox.Show("Le salaire horaire doit être entre 17,00 $ et 500,00 $.",
+                    "Validation", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                txtSalaireHoraire.Focus();
+                return;
+            }
+
+            string mdp = txtMotDePasse.Text.Trim();
+            if (mdp.Length < 8 ||
+                !mdp.Any(char.IsLetter) ||
+                !mdp.Any(char.IsDigit) ||
+                mdp.All(char.IsLetterOrDigit))
+            {
+                MessageBox.Show("Le mot de passe doit contenir au moins 8 caractères, 1 lettre, 1 chiffre et 1 caractère spécial.",
+                    "Validation", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                txtMotDePasse.Focus();
+                return;
+            }
+
+            string tel = new string(txtTelephone.Text.Where(char.IsDigit).ToArray());
+            if (tel.Length != 10)
+            {
+                MessageBox.Show("Le téléphone doit contenir exactement 10 chiffres.",
+                    "Validation", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                txtTelephone.Focus();
+                return;
+            }
+
+            string cel = new string(txtCellulaire.Text.Where(char.IsDigit).ToArray());
+            if (!string.IsNullOrWhiteSpace(txtCellulaire.Text) && cel.Length != 10)
+            {
+                MessageBox.Show("Le cellulaire doit contenir exactement 10 chiffres.",
+                    "Validation", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                txtCellulaire.Focus();
+                return;
+            }
+
+            string cp = txtCodePostal.Text.Trim().ToUpperInvariant().Replace(" ", "");
+            if (!System.Text.RegularExpressions.Regex.IsMatch(cp, @"^[A-Z]\d[A-Z]\d[A-Z]\d$"))
+            {
+                MessageBox.Show("Le code postal doit respecter le format A1A1A1.",
+                    "Validation", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                txtCodePostal.Focus();
+                return;
+            }
+
+            if (!System.Text.RegularExpressions.Regex.IsMatch(txtCourriel.Text.Trim(), @"^[^@\s]+@[^@\s]+\.[^@\s]+$"))
+            {
+                MessageBox.Show("Veuillez saisir une adresse courriel valide.",
+                    "Validation", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                txtCourriel.Focus();
+                return;
+            }
+
+            int typeChoisi = Convert.ToInt32(cboTypeEmploye.SelectedValue);
+            if (!noEmployeAModifier.HasValue && typeChoisi == 1)
+            {
+                MessageBox.Show("Impossible d'ajouter un autre administrateur.",
+                    "Validation", MessageBoxButtons.OK, MessageBoxIcon.Warning);
                 return;
             }
 
