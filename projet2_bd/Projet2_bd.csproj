@@ -159,6 +159,9 @@
     <EmbeddedResource Include="frmGestionEmployes.resx">
       <DependentUpon>frmGestionEmployes.cs</DependentUpon>
     </EmbeddedResource>
+    <EmbeddedResource Include="frmInscriptionDepense.resx">
+      <DependentUpon>frmInscriptionDepense.cs</DependentUpon>
+    </EmbeddedResource>
     <EmbeddedResource Include="frmPartie.resx">
       <DependentUpon>frmPartie.cs</DependentUpon>
     </EmbeddedResource>
