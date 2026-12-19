@@ -1,5 +1,6 @@
 ﻿using System;
 using System.Data;
+using System.Globalization;
 using System.Linq;
 using System.Windows.Forms;
 using WindowsFormsApp1.BDB56P2BKGDataSetTableAdapters;
@@ -8,30 +9,27 @@ namespace WindowsFormsApp1
 {
     public partial class frmAjouterEmploye : Form
     {
-        private BDB56P2BKGDataSet ds = new BDB56P2BKGDataSet();
-        private EmployesTableAdapter employesAdapter = new EmployesTableAdapter();
-        private ProvincesTableAdapter provincesAdapter = new ProvincesTableAdapter();
-        private TypesEmployeTableAdapter typesAdapter = new TypesEmployeTableAdapter();
+        private readonly BDB56P2BKGDataSet ds = new BDB56P2BKGDataSet();
+        private readonly EmployesTableAdapter employesAdapter = new EmployesTableAdapter();
+        private readonly ProvincesTableAdapter provincesAdapter = new ProvincesTableAdapter();
+        private readonly TypesEmployeTableAdapter typesAdapter = new TypesEmployeTableAdapter();
 
-        private Employe employeConnecte;
-        private int? noEmployeAModifier = null;
+        private readonly Employe employeConnecte;
+        private readonly int? noEmployeAModifier;
 
-        // Constructeur par défaut (requis par le Designer)
         public frmAjouterEmploye()
         {
             InitializeComponent();
         }
 
-        // Constructeur pour l'AJOUT
         public frmAjouterEmploye(Employe connecte) : this()
         {
-            this.employeConnecte = connecte;
+            employeConnecte = connecte;
         }
 
-        // Constructeur pour la MODIFICATION
         public frmAjouterEmploye(Employe connecte, int noEmploye) : this(connecte)
         {
-            this.noEmployeAModifier = noEmploye;
+            noEmployeAModifier = noEmploye;
         }
 
         private void frmAjouterEmploye_Load(object sender, EventArgs e)
@@ -43,16 +41,19 @@ namespace WindowsFormsApp1
                 typesAdapter.Fill(ds.TypesEmploye);
                 employesAdapter.Fill(ds.Employes);
 
+                nudAge.Minimum = 14;
+                nudAge.Maximum = 100;
+
                 ChargerListesDeroulantes();
 
                 if (noEmployeAModifier.HasValue)
                 {
-                    this.Text = "OmniGolf — Modifier un employé";
+                    Text = "OmniGolf — Modifier un employé";
                     ChargerInfosEmploye(noEmployeAModifier.Value);
                 }
                 else
                 {
-                    this.Text = "OmniGolf — Ajouter un employé";
+                    Text = "OmniGolf — Ajouter un employé";
                     int prochainNo = ds.Employes.Count > 0
                         ? ds.Employes.Max(emp => emp.No) + 1
                         : 1;
@@ -69,24 +70,26 @@ namespace WindowsFormsApp1
 
         private void ChargerListesDeroulantes()
         {
-            // Sexe (char(1) : 'M' ou 'F')
+            cboSexe.DataSource = null;
             cboSexe.Items.Clear();
             cboSexe.Items.Add("M");
             cboSexe.Items.Add("F");
 
-            // Provinces (colonnes Id et Nom dans BDB56P2BKGDataSet.Provinces)
             cboProvince.DataSource = ds.Provinces;
             cboProvince.DisplayMember = "Nom";
             cboProvince.ValueMember = "Id";
 
-            // Types d'employés (la Direction type 2 ne peut pas créer/assigner un Administrateur type 1)
             var typesFiltres = ds.TypesEmploye.AsEnumerable();
             if (employeConnecte != null && employeConnecte.NoTypeEmploye == 2)
             {
                 typesFiltres = typesFiltres.Where(t => t.No != 1);
             }
 
-            cboTypeEmploye.DataSource = typesFiltres.CopyToDataTable();
+            DataTable dtTypes = typesFiltres.Any()
+                ? typesFiltres.CopyToDataTable()
+                : ds.TypesEmploye.Clone();
+
+            cboTypeEmploye.DataSource = dtTypes;
             cboTypeEmploye.DisplayMember = "Description";
             cboTypeEmploye.ValueMember = "No";
         }
@@ -100,7 +103,10 @@ namespace WindowsFormsApp1
             txtPrenom.Text = emp.Prenom;
             txtNom.Text = emp.Nom;
             txtMotDePasse.Text = emp.MotDePasse;
-            cboSexe.SelectedItem = emp.Sexe.Trim();
+
+            string sexe = emp.Sexe.Trim().ToUpperInvariant();
+            cboSexe.SelectedItem = cboSexe.Items.Contains(sexe) ? (object)sexe : "M";
+
             nudAge.Value = Math.Max(nudAge.Minimum, Math.Min(nudAge.Maximum, emp.Age));
             txtNoCivique.Text = emp.NoCivique.ToString();
             txtRue.Text = emp.Rue;
@@ -108,13 +114,12 @@ namespace WindowsFormsApp1
             cboProvince.SelectedValue = emp.IdProvince;
             txtCodePostal.Text = emp.CodePostal;
             txtTelephone.Text = emp.Telephone;
-            txtCellulaire.Text = emp.IsCellulaireNull() ? "" : emp.Cellulaire;
+            txtCellulaire.Text = emp.IsCellulaireNull() ? string.Empty : emp.Cellulaire;
             txtCourriel.Text = emp.Courriel;
-            txtSalaireHoraire.Text = emp.SalaireHoraire.ToString("0.00");
+            txtSalaireHoraire.Text = emp.SalaireHoraire.ToString("0.00", CultureInfo.CurrentCulture);
             cboTypeEmploye.SelectedValue = emp.NoTypeEmploye;
-            txtRemarque.Text = emp.IsRemarqueNull() ? "" : emp.Remarque;
+            txtRemarque.Text = emp.IsRemarqueNull() ? string.Empty : emp.Remarque;
 
-            // Un employé ne peut pas modifier son propre rôle
             if (employeConnecte != null && emp.No == employeConnecte.No)
             {
                 cboTypeEmploye.Enabled = false;
@@ -123,7 +128,6 @@ namespace WindowsFormsApp1
 
         private void btnEnregistrer_Click(object sender, EventArgs e)
         {
-            // Validation des champs obligatoires
             if (string.IsNullOrWhiteSpace(txtPrenom.Text) ||
                 string.IsNullOrWhiteSpace(txtNom.Text) ||
                 string.IsNullOrWhiteSpace(txtMotDePasse.Text) ||
@@ -136,7 +140,8 @@ namespace WindowsFormsApp1
                 string.IsNullOrWhiteSpace(txtSalaireHoraire.Text) ||
                 cboSexe.SelectedItem == null ||
                 cboProvince.SelectedValue == null ||
-                cboTypeEmploye.SelectedValue == null)
+                cboTypeEmploye.SelectedValue == null ||
+                cboTypeEmploye.SelectedValue == DBNull.Value)
             {
                 MessageBox.Show("Tous les champs obligatoires doivent être remplis.",
                     "Validation", MessageBoxButtons.OK, MessageBoxIcon.Warning);
@@ -151,7 +156,8 @@ namespace WindowsFormsApp1
                 return;
             }
 
-            if (!decimal.TryParse(txtSalaireHoraire.Text.Trim(), out decimal salaireHoraire) || salaireHoraire <= 0)
+            string salaireTexte = txtSalaireHoraire.Text.Trim().Replace(',', '.');
+            if (!decimal.TryParse(salaireTexte, NumberStyles.Number, CultureInfo.InvariantCulture, out decimal salaireHoraire) || salaireHoraire <= 0)
             {
                 MessageBox.Show("Le salaire horaire doit être un montant valide supérieur à 0.",
                     "Validation", MessageBoxButtons.OK, MessageBoxIcon.Warning);
@@ -162,16 +168,17 @@ namespace WindowsFormsApp1
             try
             {
                 BDB56P2BKGDataSet.EmployesRow empRow;
+                bool estAjout = !noEmployeAModifier.HasValue;
 
-                if (noEmployeAModifier.HasValue)
-                {
-                    empRow = ds.Employes.FindByNo(noEmployeAModifier.Value);
-                    if (empRow == null) return;
-                }
-                else
+                if (estAjout)
                 {
                     empRow = ds.Employes.NewEmployesRow();
                     empRow.No = int.Parse(txtNo.Text);
+                }
+                else
+                {
+                    empRow = ds.Employes.FindByNo(noEmployeAModifier.Value);
+                    if (empRow == null) return;
                 }
 
                 empRow.MotDePasse = txtMotDePasse.Text.Trim();
@@ -183,7 +190,7 @@ namespace WindowsFormsApp1
                 empRow.Rue = txtRue.Text.Trim();
                 empRow.Ville = txtVille.Text.Trim();
                 empRow.IdProvince = cboProvince.SelectedValue.ToString();
-                empRow.CodePostal = txtCodePostal.Text.Trim().ToUpper().Replace(" ", "");
+                empRow.CodePostal = txtCodePostal.Text.Trim().ToUpperInvariant().Replace(" ", "");
                 empRow.Telephone = txtTelephone.Text.Trim().Replace("-", "").Replace(" ", "");
                 empRow.Courriel = txtCourriel.Text.Trim();
                 empRow.SalaireHoraire = salaireHoraire;
@@ -199,7 +206,7 @@ namespace WindowsFormsApp1
                 else
                     empRow.Remarque = txtRemarque.Text.Trim();
 
-                if (!noEmployeAModifier.HasValue)
+                if (estAjout)
                 {
                     ds.Employes.AddEmployesRow(empRow);
                 }
@@ -209,8 +216,8 @@ namespace WindowsFormsApp1
                 MessageBox.Show("Employé enregistré avec succès.",
                     "Succès", MessageBoxButtons.OK, MessageBoxIcon.Information);
 
-                this.DialogResult = DialogResult.OK;
-                this.Close();
+                DialogResult = DialogResult.OK;
+                Close();
             }
             catch (DBConcurrencyException)
             {
@@ -226,8 +233,8 @@ namespace WindowsFormsApp1
 
         private void btnAnnuler_Click(object sender, EventArgs e)
         {
-            this.DialogResult = DialogResult.Cancel;
-            this.Close();
+            DialogResult = DialogResult.Cancel;
+            Close();
         }
     }
 }

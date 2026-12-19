@@ -8,12 +8,12 @@ namespace WindowsFormsApp1
 {
     public partial class frmGestionEmployes : Form
     {
-        private BDB56P2BKGDataSet ds = new BDB56P2BKGDataSet();
-        private EmployesTableAdapter employesAdapter = new EmployesTableAdapter();
-        private TypesEmployeTableAdapter typesAdapter = new TypesEmployeTableAdapter();
-        private ServicesTableAdapter servicesAdapter = new ServicesTableAdapter();
+        private readonly BDB56P2BKGDataSet ds = new BDB56P2BKGDataSet();
+        private readonly EmployesTableAdapter employesAdapter = new EmployesTableAdapter();
+        private readonly TypesEmployeTableAdapter typesAdapter = new TypesEmployeTableAdapter();
+        private readonly ServicesTableAdapter servicesAdapter = new ServicesTableAdapter();
 
-        private Employe employeConnecte;
+        private readonly Employe employeConnecte;
 
         public frmGestionEmployes()
         {
@@ -22,12 +22,12 @@ namespace WindowsFormsApp1
 
         public frmGestionEmployes(Employe employe) : this()
         {
-            this.employeConnecte = employe;
+            employeConnecte = employe;
         }
 
         private void frmGestionEmployes_Load(object sender, EventArgs e)
         {
-            this.Text = "OmniGolf — Gestion des employés";
+            Text = "OmniGolf — Gestion des employés";
             ChargerEmployes();
         }
 
@@ -40,23 +40,25 @@ namespace WindowsFormsApp1
                 employesAdapter.Fill(ds.Employes);
                 servicesAdapter.Fill(ds.Services);
 
-                var listeEmployes = from emp in ds.Employes
-                                    join t in ds.TypesEmploye on emp.NoTypeEmploye equals t.No into gj
-                                    from type in gj.DefaultIfEmpty()
-                                    orderby emp.No
-                                    select new
-                                    {
-                                        emp.No,
-                                        emp.Prenom,
-                                        emp.Nom,
-                                        emp.Courriel,
-                                        emp.Telephone,
-                                        Cellulaire = emp.IsCellulaireNull() ? "" : emp.Cellulaire,
-                                        emp.NoTypeEmploye,
-                                        TypeEmploye = type != null ? type.Description : ""
-                                    };
+                var listeEmployes = (from emp in ds.Employes
+                                     join t in ds.TypesEmploye on emp.NoTypeEmploye equals t.No into gj
+                                     from type in gj.DefaultIfEmpty()
+                                     orderby emp.No
+                                     select new
+                                     {
+                                         No = emp.No,
+                                         Prenom = emp.Prenom,
+                                         Nom = emp.Nom,
+                                         Courriel = emp.Courriel,
+                                         Telephone = emp.Telephone,
+                                         Cellulaire = emp.IsCellulaireNull() ? string.Empty : emp.Cellulaire,
+                                         NoTypeEmploye = emp.NoTypeEmploye,
+                                         TypeEmploye = type != null ? type.Description : string.Empty
+                                     }).ToList();
 
-                dgvEmployes.DataSource = listeEmployes.ToList();
+                dgvEmployes.AutoGenerateColumns = true;
+                dgvEmployes.DataSource = null;
+                dgvEmployes.DataSource = listeEmployes;
 
                 if (dgvEmployes.Columns["NoTypeEmploye"] != null)
                     dgvEmployes.Columns["NoTypeEmploye"].Visible = false;
@@ -70,7 +72,7 @@ namespace WindowsFormsApp1
 
         private void btnAjouter_Click(object sender, EventArgs e)
         {
-            using (frmAjouterEmploye frm = new frmAjouterEmploye(employeConnecte))
+            using (var frm = new frmAjouterEmploye(employeConnecte))
             {
                 if (frm.ShowDialog() == DialogResult.OK)
                 {
@@ -91,7 +93,6 @@ namespace WindowsFormsApp1
             int noEmpSelectionne = Convert.ToInt32(dgvEmployes.CurrentRow.Cells["No"].Value);
             int typeEmpSelectionne = Convert.ToInt32(dgvEmployes.CurrentRow.Cells["NoTypeEmploye"].Value);
 
-            // La Direction (type 2) ne peut pas modifier un Administrateur (type 1)
             if (employeConnecte != null && employeConnecte.NoTypeEmploye == 2 && typeEmpSelectionne == 1)
             {
                 MessageBox.Show("Un membre de la Direction ne peut pas modifier un Administrateur.",
@@ -99,7 +100,7 @@ namespace WindowsFormsApp1
                 return;
             }
 
-            using (frmAjouterEmploye frm = new frmAjouterEmploye(employeConnecte, noEmpSelectionne))
+            using (var frm = new frmAjouterEmploye(employeConnecte, noEmpSelectionne))
             {
                 if (frm.ShowDialog() == DialogResult.OK)
                 {
@@ -144,7 +145,6 @@ namespace WindowsFormsApp1
                 return;
             }
 
-            // Vérification de l'intégrité référentielle (FK_Services_Employes)
             bool aDesServices = ds.Services.Any(s => s.RowState != DataRowState.Deleted && s.NoEmploye == noEmpCible);
             if (aDesServices)
             {
@@ -185,7 +185,7 @@ namespace WindowsFormsApp1
 
         private void btnFermer_Click(object sender, EventArgs e)
         {
-            this.Close();
+            Close();
         }
     }
 }
