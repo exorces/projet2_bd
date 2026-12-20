@@ -45,11 +45,17 @@
             this.dgvStat6 = new System.Windows.Forms.DataGridView();
             this.btnActualiser = new System.Windows.Forms.Button();
             this.tabControl1.SuspendLayout();
+            this.tabStat1.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.dgvStat1)).BeginInit();
+            this.tabStat2.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.dgvStat2)).BeginInit();
+            this.tabStat3.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.dgvStat3)).BeginInit();
+            this.tabStat4.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.dgvStat4)).BeginInit();
+            this.tabStat5.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.dgvStat5)).BeginInit();
+            this.tabStat6.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.dgvStat6)).BeginInit();
             this.SuspendLayout();
             // 
@@ -59,7 +65,7 @@
             this.lblTitre.Font = new System.Drawing.Font("Segoe UI", 16F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.lblTitre.Location = new System.Drawing.Point(37, 32);
             this.lblTitre.Name = "lblTitre";
-            this.lblTitre.Size = new System.Drawing.Size(279, 64);
+            this.lblTitre.Size = new System.Drawing.Size(260, 59);
             this.lblTitre.TabIndex = 0;
             this.lblTitre.Text = "Statistiques";
             // 
@@ -93,10 +99,10 @@
             // tabStat1
             // 
             this.tabStat1.Controls.Add(this.dgvStat1);
-            this.tabStat1.Location = new System.Drawing.Point(7, 51);
+            this.tabStat1.Location = new System.Drawing.Point(8, 39);
             this.tabStat1.Name = "tabStat1";
             this.tabStat1.Padding = new System.Windows.Forms.Padding(6);
-            this.tabStat1.Size = new System.Drawing.Size(1842, 964);
+            this.tabStat1.Size = new System.Drawing.Size(1841, 977);
             this.tabStat1.TabIndex = 0;
             this.tabStat1.Text = "Abonnements / année";
             this.tabStat1.UseVisualStyleBackColor = true;
@@ -113,18 +119,18 @@
             this.dgvStat1.Name = "dgvStat1";
             this.dgvStat1.ReadOnly = true;
             this.dgvStat1.RowHeadersVisible = false;
+            this.dgvStat1.RowHeadersWidth = 82;
             this.dgvStat1.SelectionMode = System.Windows.Forms.DataGridViewSelectionMode.FullRowSelect;
-            this.dgvStat1.Size = new System.Drawing.Size(1831, 951);
+            this.dgvStat1.Size = new System.Drawing.Size(1829, 965);
             this.dgvStat1.TabIndex = 0;
-
             // 
             // tabStat2
             // 
             this.tabStat2.Controls.Add(this.dgvStat2);
-            this.tabStat2.Location = new System.Drawing.Point(7, 51);
+            this.tabStat2.Location = new System.Drawing.Point(8, 39);
             this.tabStat2.Name = "tabStat2";
             this.tabStat2.Padding = new System.Windows.Forms.Padding(6);
-            this.tabStat2.Size = new System.Drawing.Size(1842, 964);
+            this.tabStat2.Size = new System.Drawing.Size(1841, 977);
             this.tabStat2.TabIndex = 1;
             this.tabStat2.Text = "Abonnements / mois";
             this.tabStat2.UseVisualStyleBackColor = true;
@@ -141,18 +147,18 @@
             this.dgvStat2.Name = "dgvStat2";
             this.dgvStat2.ReadOnly = true;
             this.dgvStat2.RowHeadersVisible = false;
+            this.dgvStat2.RowHeadersWidth = 82;
             this.dgvStat2.SelectionMode = System.Windows.Forms.DataGridViewSelectionMode.FullRowSelect;
-            this.dgvStat2.Size = new System.Drawing.Size(1831, 951);
+            this.dgvStat2.Size = new System.Drawing.Size(1829, 965);
             this.dgvStat2.TabIndex = 0;
-
             // 
             // tabStat3
             // 
             this.tabStat3.Controls.Add(this.dgvStat3);
-            this.tabStat3.Location = new System.Drawing.Point(7, 51);
+            this.tabStat3.Location = new System.Drawing.Point(8, 39);
             this.tabStat3.Name = "tabStat3";
             this.tabStat3.Padding = new System.Windows.Forms.Padding(6);
-            this.tabStat3.Size = new System.Drawing.Size(1842, 964);
+            this.tabStat3.Size = new System.Drawing.Size(1841, 977);
             this.tabStat3.TabIndex = 2;
             this.tabStat3.Text = "Parties / année";
             this.tabStat3.UseVisualStyleBackColor = true;
@@ -169,18 +175,18 @@
             this.dgvStat3.Name = "dgvStat3";
             this.dgvStat3.ReadOnly = true;
             this.dgvStat3.RowHeadersVisible = false;
+            this.dgvStat3.RowHeadersWidth = 82;
             this.dgvStat3.SelectionMode = System.Windows.Forms.DataGridViewSelectionMode.FullRowSelect;
-            this.dgvStat3.Size = new System.Drawing.Size(1831, 951);
+            this.dgvStat3.Size = new System.Drawing.Size(1829, 965);
             this.dgvStat3.TabIndex = 0;
-
             // 
             // tabStat4
             // 
             this.tabStat4.Controls.Add(this.dgvStat4);
-            this.tabStat4.Location = new System.Drawing.Point(7, 51);
+            this.tabStat4.Location = new System.Drawing.Point(8, 39);
             this.tabStat4.Name = "tabStat4";
             this.tabStat4.Padding = new System.Windows.Forms.Padding(6);
-            this.tabStat4.Size = new System.Drawing.Size(1842, 964);
+            this.tabStat4.Size = new System.Drawing.Size(1841, 977);
             this.tabStat4.TabIndex = 3;
             this.tabStat4.Text = "Parties / mois";
             this.tabStat4.UseVisualStyleBackColor = true;
@@ -197,18 +203,18 @@
             this.dgvStat4.Name = "dgvStat4";
             this.dgvStat4.ReadOnly = true;
             this.dgvStat4.RowHeadersVisible = false;
+            this.dgvStat4.RowHeadersWidth = 82;
             this.dgvStat4.SelectionMode = System.Windows.Forms.DataGridViewSelectionMode.FullRowSelect;
-            this.dgvStat4.Size = new System.Drawing.Size(1831, 951);
+            this.dgvStat4.Size = new System.Drawing.Size(1829, 965);
             this.dgvStat4.TabIndex = 0;
-
             // 
             // tabStat5
             // 
             this.tabStat5.Controls.Add(this.dgvStat5);
-            this.tabStat5.Location = new System.Drawing.Point(7, 51);
+            this.tabStat5.Location = new System.Drawing.Point(8, 39);
             this.tabStat5.Name = "tabStat5";
             this.tabStat5.Padding = new System.Windows.Forms.Padding(6);
-            this.tabStat5.Size = new System.Drawing.Size(1842, 964);
+            this.tabStat5.Size = new System.Drawing.Size(1841, 977);
             this.tabStat5.TabIndex = 4;
             this.tabStat5.Text = "Dépenses / année";
             this.tabStat5.UseVisualStyleBackColor = true;
@@ -225,18 +231,18 @@
             this.dgvStat5.Name = "dgvStat5";
             this.dgvStat5.ReadOnly = true;
             this.dgvStat5.RowHeadersVisible = false;
+            this.dgvStat5.RowHeadersWidth = 82;
             this.dgvStat5.SelectionMode = System.Windows.Forms.DataGridViewSelectionMode.FullRowSelect;
-            this.dgvStat5.Size = new System.Drawing.Size(1831, 951);
+            this.dgvStat5.Size = new System.Drawing.Size(1829, 965);
             this.dgvStat5.TabIndex = 0;
-
             // 
             // tabStat6
             // 
             this.tabStat6.Controls.Add(this.dgvStat6);
-            this.tabStat6.Location = new System.Drawing.Point(7, 51);
+            this.tabStat6.Location = new System.Drawing.Point(8, 39);
             this.tabStat6.Name = "tabStat6";
             this.tabStat6.Padding = new System.Windows.Forms.Padding(6);
-            this.tabStat6.Size = new System.Drawing.Size(1842, 964);
+            this.tabStat6.Size = new System.Drawing.Size(1841, 977);
             this.tabStat6.TabIndex = 5;
             this.tabStat6.Text = "Dépenses / mois";
             this.tabStat6.UseVisualStyleBackColor = true;
@@ -253,8 +259,9 @@
             this.dgvStat6.Name = "dgvStat6";
             this.dgvStat6.ReadOnly = true;
             this.dgvStat6.RowHeadersVisible = false;
+            this.dgvStat6.RowHeadersWidth = 82;
             this.dgvStat6.SelectionMode = System.Windows.Forms.DataGridViewSelectionMode.FullRowSelect;
-            this.dgvStat6.Size = new System.Drawing.Size(1831, 951);
+            this.dgvStat6.Size = new System.Drawing.Size(1829, 965);
             this.dgvStat6.TabIndex = 0;
             // 
             // btnActualiser
@@ -270,8 +277,8 @@
             // 
             // frmStatistiques
             // 
-            this.AutoScaleDimensions = new System.Drawing.SizeF(13F, 32F);
-            this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
+            this.AutoScaleDimensions = new System.Drawing.SizeF(192F, 192F);
+            this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Dpi;
             this.ClientSize = new System.Drawing.Size(1931, 1233);
             this.Controls.Add(this.lblTitre);
             this.Controls.Add(this.lblInfo);
@@ -284,11 +291,17 @@
             this.Text = "Statistiques";
             this.Load += new System.EventHandler(this.frmStatistiques_Load);
             this.tabControl1.ResumeLayout(false);
+            this.tabStat1.ResumeLayout(false);
             ((System.ComponentModel.ISupportInitialize)(this.dgvStat1)).EndInit();
+            this.tabStat2.ResumeLayout(false);
             ((System.ComponentModel.ISupportInitialize)(this.dgvStat2)).EndInit();
+            this.tabStat3.ResumeLayout(false);
             ((System.ComponentModel.ISupportInitialize)(this.dgvStat3)).EndInit();
+            this.tabStat4.ResumeLayout(false);
             ((System.ComponentModel.ISupportInitialize)(this.dgvStat4)).EndInit();
+            this.tabStat5.ResumeLayout(false);
             ((System.ComponentModel.ISupportInitialize)(this.dgvStat5)).EndInit();
+            this.tabStat6.ResumeLayout(false);
             ((System.ComponentModel.ISupportInitialize)(this.dgvStat6)).EndInit();
             this.ResumeLayout(false);
             this.PerformLayout();
