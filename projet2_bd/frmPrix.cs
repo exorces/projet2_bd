@@ -219,6 +219,103 @@ namespace WindowsFormsApp1
             Charger();
         }
 
+        // ---------- Menu Tests (pour tester sans passer par SSMS) ----------
+
+        /// <summary>Supprime les prix de l'année courante pour pouvoir tester la modification.</summary>
+        private void mnuDebloquer_Click(object sender, EventArgs e)
+        {
+            int annee = DateTime.Today.Year;
+
+            DialogResult reponse = MessageBox.Show(
+                "Supprimer les prix de " + annee + " pour débloquer la modification ?",
+                "Tests", MessageBoxButtons.YesNo, MessageBoxIcon.Warning);
+            if (reponse != DialogResult.Yes) return;
+
+            dataContext = new GolfDataContext();
+            var prixDeCetteAnnee = from unPrix in dataContext.PrixDepensesAbonnements
+                                   where unPrix.Annee == annee
+                                   select unPrix;
+
+            dataContext.PrixDepensesAbonnements.DeleteAllOnSubmit(prixDeCetteAnnee);
+
+            using (var porteeTransaction = new TransactionScope())
+            {
+                try
+                {
+                    dataContext.SubmitChanges();
+                    porteeTransaction.Complete();
+                    MessageBox.Show("Les prix de " + annee + " ont été supprimés. La modification est débloquée.", "Tests");
+                }
+                catch (Exception ex)
+                {
+                    MessageBox.Show(ex.Message, "Impossible de modifier la base de données");
+                }
+            }
+
+            dataContext = new GolfDataContext();
+            Charger();
+        }
+
+        /// <summary>Remet les prix d'origine de l'énoncé pour l'année courante.</summary>
+        private void mnuRestaurer_Click(object sender, EventArgs e)
+        {
+            int annee = DateTime.Today.Year;
+
+            DialogResult reponse = MessageBox.Show(
+                "Remplacer les prix de " + annee + " par les prix d'origine ?",
+                "Tests", MessageBoxButtons.YesNo, MessageBoxIcon.Question);
+            if (reponse != DialogResult.Yes) return;
+
+            // prix d'origine (énoncé) : type, prix, dépenses obligatoires
+            decimal[,] prixOrigine =
+            {
+                { 1,  900.00m, 450.00m },
+                { 2,  550.00m, 450.00m },
+                { 3, 1300.00m, 750.00m },
+                { 4, 1800.00m, 750.00m },
+                { 5, 2000.00m, 750.00m },
+                { 6, 2200.00m, 750.00m }
+            };
+
+            dataContext = new GolfDataContext();
+
+            // supprime ce qui existe déjà pour l'année
+            var prixDeCetteAnnee = from unPrix in dataContext.PrixDepensesAbonnements
+                                   where unPrix.Annee == annee
+                                   select unPrix;
+            dataContext.PrixDepensesAbonnements.DeleteAllOnSubmit(prixDeCetteAnnee);
+
+            // réinsère les 6 types
+            for (int i = 0; i < prixOrigine.GetLength(0); i++)
+            {
+                dataContext.PrixDepensesAbonnements.InsertOnSubmit(new PrixDepensesAbonnement
+                {
+                    NoTypeAbonnement = (int)prixOrigine[i, 0],
+                    Annee = annee,
+                    Prix = prixOrigine[i, 1],
+                    DepensesObligatoires = prixOrigine[i, 2],
+                    Remarque = null
+                });
+            }
+
+            using (var porteeTransaction = new TransactionScope())
+            {
+                try
+                {
+                    dataContext.SubmitChanges();
+                    porteeTransaction.Complete();
+                    MessageBox.Show("Les prix d'origine de " + annee + " ont été restaurés.", "Tests");
+                }
+                catch (Exception ex)
+                {
+                    MessageBox.Show(ex.Message, "Impossible de modifier la base de données");
+                }
+            }
+
+            dataContext = new GolfDataContext();
+            Charger();
+        }
+
         private void btnFermer_Click(object sender, EventArgs e)
         {
             Close();
