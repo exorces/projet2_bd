@@ -11,11 +11,13 @@ namespace WindowsFormsApp1
         {
             int annee = DateTime.Today.Year;
 
-            bool abonneCetteAnnee = db.Abonnements
-                .Any(a => a.Id == idAbonnement && a.DateAbonnement.Year == annee);
+            bool abonneCetteAnnee = (from a in db.Abonnements
+                                     where a.Id == idAbonnement && a.DateAbonnement.Year == annee
+                                     select a).Any();
 
-            bool reabonneCetteAnnee = db.Reabonnements
-                .Any(r => r.IdAbonnement == idAbonnement && r.DateRenouvellement.Year == annee);
+            bool reabonneCetteAnnee = (from r in db.Reabonnements
+                                       where r.IdAbonnement == idAbonnement && r.DateRenouvellement.Year == annee
+                                       select r).Any();
 
             return abonneCetteAnnee || reabonneCetteAnnee;
         }

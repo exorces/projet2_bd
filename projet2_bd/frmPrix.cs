@@ -1,8 +1,8 @@
 ﻿using System;
-using System.ComponentModel;
+using System.Collections.Generic;
 using System.Data.SqlClient;
-using System.Globalization;
 using System.Linq;
+using System.Transactions;
 using System.Windows.Forms;
 
 namespace WindowsFormsApp1
@@ -15,18 +15,8 @@ namespace WindowsFormsApp1
     {
         private const decimal MONTANT_MAX = 99999.99m;
 
-        public class LignePrix
-        {
-            public int NoTypeAbonnement { get; set; }
-            public string Description { get; set; }
-            public int AnneeEnVigueur { get; set; }
-            public decimal Prix { get; set; }
-            public decimal DepensesObligatoires { get; set; }
-            public string Remarque { get; set; }
-        }
-
-        private BindingList<LignePrix> lignes = new BindingList<LignePrix>();
-        private bool modifiable;
+        private GolfDataContext dataContext = new GolfDataContext();
+        private List<LignePrix> lignes = new List<LignePrix>();
 
         public frmPrix()
         {
@@ -39,23 +29,22 @@ namespace WindowsFormsApp1
             dgvPrix.AutoGenerateColumns = false;
             dgvPrix.Columns.Clear();
 
-            dgvPrix.Columns.Add(CreerColonne("NoTypeAbonnement", "No", 50, true, null));
-            dgvPrix.Columns.Add(CreerColonne("Description", "Type d'abonnement", 250, true, null));
-            dgvPrix.Columns.Add(CreerColonne("AnneeEnVigueur", "En vigueur depuis", 110, true, null));
-            dgvPrix.Columns.Add(CreerColonne("Prix", "Prix annuel", 110, false, "C2"));
-            dgvPrix.Columns.Add(CreerColonne("DepensesObligatoires", "Dépenses obligatoires", 140, false, "C2"));
+            dgvPrix.Columns.Add(CreerColonne("NoTypeAbonnement", "No", 50, true));
+            dgvPrix.Columns.Add(CreerColonne("Description", "Type d'abonnement", 250, true));
+            dgvPrix.Columns.Add(CreerColonne("AnneeEnVigueur", "En vigueur depuis", 110, true));
+            dgvPrix.Columns.Add(CreerColonne("Prix", "Prix annuel ($)", 110, false));
+            dgvPrix.Columns.Add(CreerColonne("DepensesObligatoires", "Dépenses obligatoires ($)", 160, false));
+            dgvPrix.Columns.Add(CreerColonne("Remarque", "Remarque", 200, false));
 
-            DataGridViewTextBoxColumn colRemarque = CreerColonne("Remarque", "Remarque", 200, false, null);
-            colRemarque.MaxInputLength = 255;
-            colRemarque.AutoSizeMode = DataGridViewAutoSizeColumnMode.Fill;
-            dgvPrix.Columns.Add(colRemarque);
-
+            dgvPrix.Columns["Prix"].DefaultCellStyle.Format = "0.00";
+            dgvPrix.Columns["DepensesObligatoires"].DefaultCellStyle.Format = "0.00";
             dgvPrix.Columns["Prix"].DefaultCellStyle.Alignment = DataGridViewContentAlignment.MiddleRight;
             dgvPrix.Columns["DepensesObligatoires"].DefaultCellStyle.Alignment = DataGridViewContentAlignment.MiddleRight;
+            ((DataGridViewTextBoxColumn)dgvPrix.Columns["Remarque"]).MaxInputLength = 255;
+            dgvPrix.Columns["Remarque"].AutoSizeMode = DataGridViewAutoSizeColumnMode.Fill;
         }
 
-        private static DataGridViewTextBoxColumn CreerColonne(string propriete, string entete, int largeur,
-            bool lectureSeule, string format)
+        private static DataGridViewTextBoxColumn CreerColonne(string propriete, string entete, int largeur, bool lectureSeule)
         {
             DataGridViewTextBoxColumn col = new DataGridViewTextBoxColumn();
             col.Name = propriete;
@@ -64,7 +53,6 @@ namespace WindowsFormsApp1
             col.Width = largeur;
             col.ReadOnly = lectureSeule;
             col.SortMode = DataGridViewColumnSortMode.NotSortable;
-            if (format != null) col.DefaultCellStyle.Format = format;
             if (lectureSeule) col.DefaultCellStyle.BackColor = System.Drawing.SystemColors.Control;
             return col;
         }
@@ -77,40 +65,39 @@ namespace WindowsFormsApp1
         private void Charger()
         {
             int annee = DateTime.Today.Year;
-            lignes = new BindingList<LignePrix>();
+            bool modifiable = false;
 
             try
             {
-                using (GolfDataContext db = new GolfDataContext())
+                var types = from unType in dataContext.TypesAbonnements
+                            orderby unType.No
+                            select unType;
+
+                lignes = new List<LignePrix>();
+                foreach (var unType in types.ToList())
                 {
-                    var types = (from t in db.TypesAbonnements
-                                 orderby t.No
-                                 select new { t.No, t.Description }).ToList();
+                    // prix en vigueur = la ligne la plus récente
+                    PrixDepensesAbonnement courant = PrixHelper.GetPrixCourant(dataContext, unType.No, annee);
 
-                    foreach (var t in types)
+                    lignes.Add(new LignePrix
                     {
-                        PrixDepensesAbonnement courant = PrixHelper.GetPrixCourant(db, t.No, annee);
-                        lignes.Add(new LignePrix
-                        {
-                            NoTypeAbonnement = t.No,
-                            Description = t.Description,
-                            AnneeEnVigueur = courant != null ? courant.Annee : annee,
-                            Prix = courant != null ? courant.Prix : 0m,
-                            DepensesObligatoires = courant != null ? courant.DepensesObligatoires : 0m,
-                            Remarque = courant != null ? courant.Remarque : null
-                        });
-                    }
-
-                    modifiable = PrixHelper.PrixModifiablesCetteAnnee(db);
+                        NoTypeAbonnement = unType.No,
+                        Description = unType.Description,
+                        AnneeEnVigueur = courant != null ? courant.Annee : annee,
+                        Prix = courant != null ? courant.Prix : 0m,
+                        DepensesObligatoires = courant != null ? courant.DepensesObligatoires : 0m,
+                        Remarque = courant != null ? courant.Remarque : null
+                    });
                 }
+
+                modifiable = PrixHelper.PrixModifiablesCetteAnnee(dataContext);
             }
             catch (Exception ex)
             {
-                MessageBox.Show("Erreur lors du chargement des prix :\n" + ex.Message,
-                    "Erreur", MessageBoxButtons.OK, MessageBoxIcon.Error);
-                modifiable = false;
+                MessageBox.Show(ex.Message, "Impossible de charger les prix");
             }
 
+            dgvPrix.DataSource = null;
             dgvPrix.DataSource = lignes;
             dgvPrix.ReadOnly = !modifiable;
             btnEnregistrer.Enabled = modifiable;
@@ -140,53 +127,24 @@ namespace WindowsFormsApp1
             if (dgvPrix.ReadOnly || !dgvPrix.IsCurrentCellInEditMode) return;
 
             decimal montant;
-            if (!EssayerLireMontant(Convert.ToString(e.FormattedValue), out montant))
+            if (!decimal.TryParse(e.FormattedValue.ToString(), out montant))
             {
-                dgvPrix.Rows[e.RowIndex].ErrorText = "Montant invalide.";
-                MessageBox.Show("Veuillez entrer un montant valide (ex. : 1300,00).", "Validation",
-                    MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                dgvPrix.Rows[e.RowIndex].ErrorText = "Le montant doit être un nombre (ex. : 1300,00)";
                 e.Cancel = true;
-                return;
             }
-            if (montant < 0 || montant > MONTANT_MAX)
+            else if (montant < 0 || montant > MONTANT_MAX)
             {
-                dgvPrix.Rows[e.RowIndex].ErrorText = "Montant hors limites.";
-                MessageBox.Show("Le montant doit être entre 0,00 $ et " + MONTANT_MAX.ToString("C2") + ".",
-                    "Validation", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                dgvPrix.Rows[e.RowIndex].ErrorText = "Le montant doit être entre 0,00 et " + MONTANT_MAX;
                 e.Cancel = true;
-                return;
             }
-            dgvPrix.Rows[e.RowIndex].ErrorText = "";
-        }
-
-        private void dgvPrix_CellParsing(object sender, DataGridViewCellParsingEventArgs e)
-        {
-            string colonne = dgvPrix.Columns[e.ColumnIndex].Name;
-            if (colonne != "Prix" && colonne != "DepensesObligatoires") return;
-
-            decimal montant;
-            if (EssayerLireMontant(Convert.ToString(e.Value), out montant))
-            {
-                e.Value = montant;
-                e.ParsingApplied = true;
-            }
+            else dgvPrix.Rows[e.RowIndex].ErrorText = "";
         }
 
         private void dgvPrix_DataError(object sender, DataGridViewDataErrorEventArgs e)
         {
+            dgvPrix.Rows[e.RowIndex].ErrorText = "Valeur invalide";
             e.ThrowException = false;
             e.Cancel = true;
-        }
-
-        /// <summary>Accepte "1300", "1 300,00", "1300.00", "1 300,00 $".</summary>
-        private static bool EssayerLireMontant(string texte, out decimal montant)
-        {
-            montant = 0;
-            if (string.IsNullOrWhiteSpace(texte)) return false;
-
-            string nettoye = texte.Replace("$", "").Replace(" ", "").Replace(" ", "").Trim();
-            return decimal.TryParse(nettoye, NumberStyles.Number, CultureInfo.CurrentCulture, out montant)
-                || decimal.TryParse(nettoye, NumberStyles.Number, CultureInfo.InvariantCulture, out montant);
         }
 
         // ---------- Enregistrement (une transaction) ----------
@@ -202,69 +160,57 @@ namespace WindowsFormsApp1
                 "Confirmation", MessageBoxButtons.YesNo, MessageBoxIcon.Question);
             if (reponse != DialogResult.Yes) return;
 
-            try
+            // conflit d'accès : un autre utilisateur a pu enregistrer depuis l'ouverture du formulaire
+            if (!PrixHelper.PrixModifiablesCetteAnnee(dataContext))
             {
-                using (GolfDataContext db = new GolfDataContext())
+                MessageBox.Show("Un autre utilisateur a déjà enregistré les prix pour " + annee + ".\n" +
+                    "Les données vont être rechargées.", "Conflit d'accès");
+                Charger();
+                return;
+            }
+
+            // insère une ligne pour chaque type, modifié ou non
+            foreach (LignePrix uneLigne in lignes)
+            {
+                string remarque = uneLigne.Remarque == null ? "" : uneLigne.Remarque.Trim();
+
+                dataContext.PrixDepensesAbonnements.InsertOnSubmit(new PrixDepensesAbonnement
                 {
-                    db.Connection.Open();
-                    using (var transaction = db.Connection.BeginTransaction())
-                    {
-                        db.Transaction = transaction;
-                        try
-                        {
-                            // Conflit d'accès : quelqu'un a pu enregistrer depuis l'ouverture du formulaire.
-                            if (!PrixHelper.PrixModifiablesCetteAnnee(db))
-                            {
-                                transaction.Rollback();
-                                MessageBox.Show(
-                                    "Un autre utilisateur a déjà enregistré les prix pour " + annee + ".\n" +
-                                    "Les données vont être rechargées.",
-                                    "Conflit d'accès", MessageBoxButtons.OK, MessageBoxIcon.Warning);
-                                Charger();
-                                return;
-                            }
+                    NoTypeAbonnement = uneLigne.NoTypeAbonnement,
+                    Annee = annee,
+                    Prix = uneLigne.Prix,
+                    DepensesObligatoires = uneLigne.DepensesObligatoires,
+                    Remarque = remarque == "" ? null : remarque
+                });
+            }
 
-                            foreach (LignePrix l in lignes)
-                            {
-                                string remarque = l.Remarque == null ? null : l.Remarque.Trim();
-                                db.PrixDepensesAbonnements.InsertOnSubmit(new PrixDepensesAbonnement
-                                {
-                                    NoTypeAbonnement = l.NoTypeAbonnement,
-                                    Annee = annee,
-                                    Prix = l.Prix,
-                                    DepensesObligatoires = l.DepensesObligatoires,
-                                    Remarque = string.IsNullOrEmpty(remarque) ? null : remarque
-                                });
-                            }
+            using (var porteeTransaction = new TransactionScope())
+            {
+                try
+                {
+                    dataContext.SubmitChanges();
+                    porteeTransaction.Complete();
 
-                            db.SubmitChanges();
-                            transaction.Commit();
-                        }
-                        catch
-                        {
-                            transaction.Rollback();
-                            throw;
-                        }
-                    }
+                    MessageBox.Show("Les prix et dépenses obligatoires de " + annee + " ont été enregistrés.",
+                        "Modification des prix");
                 }
+                catch (SqlException ex)
+                {
+                    if (ex.Number == 2627 || ex.Number == 2601)
+                        MessageBox.Show("Un autre utilisateur a enregistré les prix pour " + annee + " en même temps.\n" +
+                            "Aucune modification n'a été faite.", "Conflit d'accès");
+                    else
+                        MessageBox.Show(ex.Message, "Impossible de modifier la base de données");
+                }
+                catch (Exception ex)
+                {
+                    MessageBox.Show(ex.Message, "Impossible de modifier la base de données");
+                }
+            }
 
-                MessageBox.Show("Les prix et dépenses obligatoires de " + annee + " ont été enregistrés.",
-                    "Succès", MessageBoxButtons.OK, MessageBoxIcon.Information);
-                Charger();
-            }
-            catch (SqlException ex) when (ex.Number == 2627 || ex.Number == 2601)
-            {
-                MessageBox.Show(
-                    "Un autre utilisateur a enregistré les prix pour " + annee + " en même temps.\n" +
-                    "Aucune modification n'a été faite. Les données vont être rechargées.",
-                    "Conflit d'accès", MessageBoxButtons.OK, MessageBoxIcon.Warning);
-                Charger();
-            }
-            catch (Exception ex)
-            {
-                MessageBox.Show("Erreur lors de l'enregistrement :\n" + ex.Message,
-                    "Erreur", MessageBoxButtons.OK, MessageBoxIcon.Error);
-            }
+            // vide les insertions en attente et recharge
+            dataContext = new GolfDataContext();
+            Charger();
         }
 
         private void btnAnnuler_Click(object sender, EventArgs e)
@@ -277,5 +223,15 @@ namespace WindowsFormsApp1
         {
             Close();
         }
+    }
+
+    public class LignePrix
+    {
+        public int NoTypeAbonnement { get; set; }
+        public string Description { get; set; }
+        public int AnneeEnVigueur { get; set; }
+        public decimal Prix { get; set; }
+        public decimal DepensesObligatoires { get; set; }
+        public string Remarque { get; set; }
     }
 }

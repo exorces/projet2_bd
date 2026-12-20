@@ -73,7 +73,6 @@
             this.dgvPrix.RowHeadersWidth = 56;
             this.dgvPrix.Size = new System.Drawing.Size(1553, 512);
             this.dgvPrix.TabIndex = 2;
-            this.dgvPrix.CellParsing += new System.Windows.Forms.DataGridViewCellParsingEventHandler(this.dgvPrix_CellParsing);
             this.dgvPrix.CellValidating += new System.Windows.Forms.DataGridViewCellValidatingEventHandler(this.dgvPrix_CellValidating);
             this.dgvPrix.DataError += new System.Windows.Forms.DataGridViewDataErrorEventHandler(this.dgvPrix_DataError);
             //
