@@ -12,6 +12,7 @@ namespace WindowsFormsApp1
 {
     public partial class frmAbonnement : Form
     {
+
         public frmAbonnement()
         {
             InitializeComponent();
@@ -593,10 +594,6 @@ namespace WindowsFormsApp1
 
 
 
-
-
-
-
         private void tabPage2_Click(object sender, EventArgs e)
         {
 
@@ -764,6 +761,21 @@ namespace WindowsFormsApp1
             {
                 ActiverChampsEnfantsSelonNombre((int)nudNombreEnfants.Value);
             }
+        }
+
+        private void frmAbonnement_Load(object sender, EventArgs e)
+        {
+
+        }
+
+        private void tabPage1_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void label1_Click(object sender, EventArgs e)
+        {
+
         }
     }
 }

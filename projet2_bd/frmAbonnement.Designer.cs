@@ -46,6 +46,71 @@
             this.tabControl1 = new System.Windows.Forms.TabControl();
             this.tabPage1 = new System.Windows.Forms.TabPage();
             this.tabPage2 = new System.Windows.Forms.TabPage();
+            this.nudNombreEnfants = new System.Windows.Forms.NumericUpDown();
+            this.label55 = new System.Windows.Forms.Label();
+            this.label56 = new System.Windows.Forms.Label();
+            this.cmbSexeEnfant8 = new System.Windows.Forms.ComboBox();
+            this.dtpDateNaissanceEnfant8 = new System.Windows.Forms.DateTimePicker();
+            this.label57 = new System.Windows.Forms.Label();
+            this.txtRemarqueEnfant8 = new System.Windows.Forms.TextBox();
+            this.txtPrenomEnfant8 = new System.Windows.Forms.TextBox();
+            this.txtNomEnfant8 = new System.Windows.Forms.TextBox();
+            this.label58 = new System.Windows.Forms.Label();
+            this.label59 = new System.Windows.Forms.Label();
+            this.label60 = new System.Windows.Forms.Label();
+            this.label61 = new System.Windows.Forms.Label();
+            this.cmbSexeEnfant9 = new System.Windows.Forms.ComboBox();
+            this.dtpDateNaissanceEnfant9 = new System.Windows.Forms.DateTimePicker();
+            this.label62 = new System.Windows.Forms.Label();
+            this.txtRemarqueEnfant9 = new System.Windows.Forms.TextBox();
+            this.txtPrenomEnfant9 = new System.Windows.Forms.TextBox();
+            this.txtNomEnfant9 = new System.Windows.Forms.TextBox();
+            this.label63 = new System.Windows.Forms.Label();
+            this.label64 = new System.Windows.Forms.Label();
+            this.label65 = new System.Windows.Forms.Label();
+            this.label66 = new System.Windows.Forms.Label();
+            this.cmbSexeEnfant7 = new System.Windows.Forms.ComboBox();
+            this.dtpDateNaissanceEnfant7 = new System.Windows.Forms.DateTimePicker();
+            this.label67 = new System.Windows.Forms.Label();
+            this.txtRemarqueEnfant7 = new System.Windows.Forms.TextBox();
+            this.txtPrenomEnfant7 = new System.Windows.Forms.TextBox();
+            this.txtNomEnfant7 = new System.Windows.Forms.TextBox();
+            this.label68 = new System.Windows.Forms.Label();
+            this.label69 = new System.Windows.Forms.Label();
+            this.label38 = new System.Windows.Forms.Label();
+            this.label41 = new System.Windows.Forms.Label();
+            this.cmbSexeEnfant5 = new System.Windows.Forms.ComboBox();
+            this.dtpDateNaissanceEnfant5 = new System.Windows.Forms.DateTimePicker();
+            this.label42 = new System.Windows.Forms.Label();
+            this.txtRemarqueEnfant5 = new System.Windows.Forms.TextBox();
+            this.txtPrenomEnfant5 = new System.Windows.Forms.TextBox();
+            this.txtNomEnfant5 = new System.Windows.Forms.TextBox();
+            this.label43 = new System.Windows.Forms.Label();
+            this.label44 = new System.Windows.Forms.Label();
+            this.label45 = new System.Windows.Forms.Label();
+            this.label46 = new System.Windows.Forms.Label();
+            this.cmbSexeEnfant6 = new System.Windows.Forms.ComboBox();
+            this.dtpDateNaissanceEnfant6 = new System.Windows.Forms.DateTimePicker();
+            this.label47 = new System.Windows.Forms.Label();
+            this.txtRemarqueEnfant6 = new System.Windows.Forms.TextBox();
+            this.txtPrenomEnfant6 = new System.Windows.Forms.TextBox();
+            this.txtNomEnfant6 = new System.Windows.Forms.TextBox();
+            this.label48 = new System.Windows.Forms.Label();
+            this.label49 = new System.Windows.Forms.Label();
+            this.label50 = new System.Windows.Forms.Label();
+            this.label51 = new System.Windows.Forms.Label();
+            this.cmbSexeEnfant4 = new System.Windows.Forms.ComboBox();
+            this.dtpDateNaissanceEnfant4 = new System.Windows.Forms.DateTimePicker();
+            this.label52 = new System.Windows.Forms.Label();
+            this.txtRemarqueEnfant4 = new System.Windows.Forms.TextBox();
+            this.txtPrenomEnfant4 = new System.Windows.Forms.TextBox();
+            this.txtNomEnfant4 = new System.Windows.Forms.TextBox();
+            this.label53 = new System.Windows.Forms.Label();
+            this.label54 = new System.Windows.Forms.Label();
+            this.label32 = new System.Windows.Forms.Label();
+            this.txtNoCivique = new System.Windows.Forms.TextBox();
+            this.label25 = new System.Windows.Forms.Label();
+            this.txtRemarquePrincipal = new System.Windows.Forms.TextBox();
             this.label18 = new System.Windows.Forms.Label();
             this.txtCellulaire = new System.Windows.Forms.TextBox();
             this.cmbProvince = new System.Windows.Forms.ComboBox();
@@ -117,71 +182,6 @@
             this.txtVille = new System.Windows.Forms.TextBox();
             this.txtCodePostal = new System.Windows.Forms.TextBox();
             this.txtNomPrincipal = new System.Windows.Forms.TextBox();
-            this.label25 = new System.Windows.Forms.Label();
-            this.txtRemarquePrincipal = new System.Windows.Forms.TextBox();
-            this.label32 = new System.Windows.Forms.Label();
-            this.txtNoCivique = new System.Windows.Forms.TextBox();
-            this.label38 = new System.Windows.Forms.Label();
-            this.label41 = new System.Windows.Forms.Label();
-            this.cmbSexeEnfant5 = new System.Windows.Forms.ComboBox();
-            this.dtpDateNaissanceEnfant5 = new System.Windows.Forms.DateTimePicker();
-            this.label42 = new System.Windows.Forms.Label();
-            this.txtRemarqueEnfant5 = new System.Windows.Forms.TextBox();
-            this.txtPrenomEnfant5 = new System.Windows.Forms.TextBox();
-            this.txtNomEnfant5 = new System.Windows.Forms.TextBox();
-            this.label43 = new System.Windows.Forms.Label();
-            this.label44 = new System.Windows.Forms.Label();
-            this.label45 = new System.Windows.Forms.Label();
-            this.label46 = new System.Windows.Forms.Label();
-            this.cmbSexeEnfant6 = new System.Windows.Forms.ComboBox();
-            this.dtpDateNaissanceEnfant6 = new System.Windows.Forms.DateTimePicker();
-            this.label47 = new System.Windows.Forms.Label();
-            this.txtRemarqueEnfant6 = new System.Windows.Forms.TextBox();
-            this.txtPrenomEnfant6 = new System.Windows.Forms.TextBox();
-            this.txtNomEnfant6 = new System.Windows.Forms.TextBox();
-            this.label48 = new System.Windows.Forms.Label();
-            this.label49 = new System.Windows.Forms.Label();
-            this.label50 = new System.Windows.Forms.Label();
-            this.label51 = new System.Windows.Forms.Label();
-            this.cmbSexeEnfant4 = new System.Windows.Forms.ComboBox();
-            this.dtpDateNaissanceEnfant4 = new System.Windows.Forms.DateTimePicker();
-            this.label52 = new System.Windows.Forms.Label();
-            this.txtRemarqueEnfant4 = new System.Windows.Forms.TextBox();
-            this.txtPrenomEnfant4 = new System.Windows.Forms.TextBox();
-            this.txtNomEnfant4 = new System.Windows.Forms.TextBox();
-            this.label53 = new System.Windows.Forms.Label();
-            this.label54 = new System.Windows.Forms.Label();
-            this.label55 = new System.Windows.Forms.Label();
-            this.label56 = new System.Windows.Forms.Label();
-            this.cmbSexeEnfant8 = new System.Windows.Forms.ComboBox();
-            this.dtpDateNaissanceEnfant8 = new System.Windows.Forms.DateTimePicker();
-            this.label57 = new System.Windows.Forms.Label();
-            this.txtRemarqueEnfant8 = new System.Windows.Forms.TextBox();
-            this.txtPrenomEnfant8 = new System.Windows.Forms.TextBox();
-            this.txtNomEnfant8 = new System.Windows.Forms.TextBox();
-            this.label58 = new System.Windows.Forms.Label();
-            this.label59 = new System.Windows.Forms.Label();
-            this.label60 = new System.Windows.Forms.Label();
-            this.label61 = new System.Windows.Forms.Label();
-            this.cmbSexeEnfant9 = new System.Windows.Forms.ComboBox();
-            this.dtpDateNaissanceEnfant9 = new System.Windows.Forms.DateTimePicker();
-            this.label62 = new System.Windows.Forms.Label();
-            this.txtRemarqueEnfant9 = new System.Windows.Forms.TextBox();
-            this.txtPrenomEnfant9 = new System.Windows.Forms.TextBox();
-            this.txtNomEnfant9 = new System.Windows.Forms.TextBox();
-            this.label63 = new System.Windows.Forms.Label();
-            this.label64 = new System.Windows.Forms.Label();
-            this.label65 = new System.Windows.Forms.Label();
-            this.label66 = new System.Windows.Forms.Label();
-            this.cmbSexeEnfant7 = new System.Windows.Forms.ComboBox();
-            this.dtpDateNaissanceEnfant7 = new System.Windows.Forms.DateTimePicker();
-            this.label67 = new System.Windows.Forms.Label();
-            this.txtRemarqueEnfant7 = new System.Windows.Forms.TextBox();
-            this.txtPrenomEnfant7 = new System.Windows.Forms.TextBox();
-            this.txtNomEnfant7 = new System.Windows.Forms.TextBox();
-            this.label68 = new System.Windows.Forms.Label();
-            this.label69 = new System.Windows.Forms.Label();
-            this.nudNombreEnfants = new System.Windows.Forms.NumericUpDown();
             ((System.ComponentModel.ISupportInitialize)(this.dgvAbonnements)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.abonnementBindingSource)).BeginInit();
             this.tabControl1.SuspendLayout();
@@ -334,10 +334,11 @@
             this.tabPage1.Location = new System.Drawing.Point(8, 39);
             this.tabPage1.Name = "tabPage1";
             this.tabPage1.Padding = new System.Windows.Forms.Padding(3);
-            this.tabPage1.Size = new System.Drawing.Size(2456, 1293);
+            this.tabPage1.Size = new System.Drawing.Size(2456, 1712);
             this.tabPage1.TabIndex = 0;
             this.tabPage1.Text = "tabPage1";
             this.tabPage1.UseVisualStyleBackColor = true;
+            this.tabPage1.Click += new System.EventHandler(this.tabPage1_Click);
             // 
             // tabPage2
             // 
@@ -485,6 +486,607 @@
             this.tabPage2.Text = "tabPage2";
             this.tabPage2.UseVisualStyleBackColor = true;
             this.tabPage2.Click += new System.EventHandler(this.tabPage2_Click);
+            // 
+            // nudNombreEnfants
+            // 
+            this.nudNombreEnfants.Location = new System.Drawing.Point(258, 422);
+            this.nudNombreEnfants.Maximum = new decimal(new int[] {
+            9,
+            0,
+            0,
+            0});
+            this.nudNombreEnfants.Minimum = new decimal(new int[] {
+            3,
+            0,
+            0,
+            0});
+            this.nudNombreEnfants.Name = "nudNombreEnfants";
+            this.nudNombreEnfants.Size = new System.Drawing.Size(120, 31);
+            this.nudNombreEnfants.TabIndex = 141;
+            this.nudNombreEnfants.Value = new decimal(new int[] {
+            3,
+            0,
+            0,
+            0});
+            this.nudNombreEnfants.ValueChanged += new System.EventHandler(this.nudNombreEnfants_ValueChanged);
+            // 
+            // label55
+            // 
+            this.label55.AutoSize = true;
+            this.label55.Enabled = false;
+            this.label55.Location = new System.Drawing.Point(1468, 1377);
+            this.label55.Name = "label55";
+            this.label55.Size = new System.Drawing.Size(61, 25);
+            this.label55.TabIndex = 140;
+            this.label55.Text = "Sexe";
+            // 
+            // label56
+            // 
+            this.label56.AutoSize = true;
+            this.label56.Enabled = false;
+            this.label56.Location = new System.Drawing.Point(839, 1369);
+            this.label56.Name = "label56";
+            this.label56.Size = new System.Drawing.Size(191, 25);
+            this.label56.TabIndex = 139;
+            this.label56.Text = "Date de naissance";
+            // 
+            // cmbSexeEnfant8
+            // 
+            this.cmbSexeEnfant8.Enabled = false;
+            this.cmbSexeEnfant8.FormattingEnabled = true;
+            this.cmbSexeEnfant8.Location = new System.Drawing.Point(1636, 1374);
+            this.cmbSexeEnfant8.Name = "cmbSexeEnfant8";
+            this.cmbSexeEnfant8.Size = new System.Drawing.Size(121, 33);
+            this.cmbSexeEnfant8.TabIndex = 138;
+            // 
+            // dtpDateNaissanceEnfant8
+            // 
+            this.dtpDateNaissanceEnfant8.Enabled = false;
+            this.dtpDateNaissanceEnfant8.Location = new System.Drawing.Point(1076, 1369);
+            this.dtpDateNaissanceEnfant8.Name = "dtpDateNaissanceEnfant8";
+            this.dtpDateNaissanceEnfant8.Size = new System.Drawing.Size(200, 31);
+            this.dtpDateNaissanceEnfant8.TabIndex = 137;
+            // 
+            // label57
+            // 
+            this.label57.AutoSize = true;
+            this.label57.Enabled = false;
+            this.label57.Location = new System.Drawing.Point(461, 1369);
+            this.label57.Name = "label57";
+            this.label57.Size = new System.Drawing.Size(86, 25);
+            this.label57.TabIndex = 136;
+            this.label57.Text = "Prenom";
+            // 
+            // txtRemarqueEnfant8
+            // 
+            this.txtRemarqueEnfant8.Enabled = false;
+            this.txtRemarqueEnfant8.Location = new System.Drawing.Point(2061, 1377);
+            this.txtRemarqueEnfant8.Name = "txtRemarqueEnfant8";
+            this.txtRemarqueEnfant8.Size = new System.Drawing.Size(100, 31);
+            this.txtRemarqueEnfant8.TabIndex = 135;
+            // 
+            // txtPrenomEnfant8
+            // 
+            this.txtPrenomEnfant8.Enabled = false;
+            this.txtPrenomEnfant8.Location = new System.Drawing.Point(684, 1366);
+            this.txtPrenomEnfant8.Name = "txtPrenomEnfant8";
+            this.txtPrenomEnfant8.Size = new System.Drawing.Size(100, 31);
+            this.txtPrenomEnfant8.TabIndex = 134;
+            // 
+            // txtNomEnfant8
+            // 
+            this.txtNomEnfant8.Enabled = false;
+            this.txtNomEnfant8.Location = new System.Drawing.Point(185, 1363);
+            this.txtNomEnfant8.Name = "txtNomEnfant8";
+            this.txtNomEnfant8.Size = new System.Drawing.Size(100, 31);
+            this.txtNomEnfant8.TabIndex = 133;
+            // 
+            // label58
+            // 
+            this.label58.AutoSize = true;
+            this.label58.Enabled = false;
+            this.label58.Location = new System.Drawing.Point(1825, 1380);
+            this.label58.Name = "label58";
+            this.label58.Size = new System.Drawing.Size(122, 25);
+            this.label58.TabIndex = 132;
+            this.label58.Text = "Remarques";
+            // 
+            // label59
+            // 
+            this.label59.AutoSize = true;
+            this.label59.Enabled = false;
+            this.label59.Location = new System.Drawing.Point(23, 1363);
+            this.label59.Name = "label59";
+            this.label59.Size = new System.Drawing.Size(56, 25);
+            this.label59.TabIndex = 131;
+            this.label59.Text = "Nom";
+            // 
+            // label60
+            // 
+            this.label60.AutoSize = true;
+            this.label60.Enabled = false;
+            this.label60.Location = new System.Drawing.Point(1468, 1472);
+            this.label60.Name = "label60";
+            this.label60.Size = new System.Drawing.Size(61, 25);
+            this.label60.TabIndex = 130;
+            this.label60.Text = "Sexe";
+            // 
+            // label61
+            // 
+            this.label61.AutoSize = true;
+            this.label61.Enabled = false;
+            this.label61.Location = new System.Drawing.Point(841, 1461);
+            this.label61.Name = "label61";
+            this.label61.Size = new System.Drawing.Size(191, 25);
+            this.label61.TabIndex = 129;
+            this.label61.Text = "Date de naissance";
+            // 
+            // cmbSexeEnfant9
+            // 
+            this.cmbSexeEnfant9.Enabled = false;
+            this.cmbSexeEnfant9.FormattingEnabled = true;
+            this.cmbSexeEnfant9.Location = new System.Drawing.Point(1636, 1464);
+            this.cmbSexeEnfant9.Name = "cmbSexeEnfant9";
+            this.cmbSexeEnfant9.Size = new System.Drawing.Size(121, 33);
+            this.cmbSexeEnfant9.TabIndex = 128;
+            // 
+            // dtpDateNaissanceEnfant9
+            // 
+            this.dtpDateNaissanceEnfant9.Enabled = false;
+            this.dtpDateNaissanceEnfant9.Location = new System.Drawing.Point(1079, 1456);
+            this.dtpDateNaissanceEnfant9.Name = "dtpDateNaissanceEnfant9";
+            this.dtpDateNaissanceEnfant9.Size = new System.Drawing.Size(200, 31);
+            this.dtpDateNaissanceEnfant9.TabIndex = 127;
+            // 
+            // label62
+            // 
+            this.label62.AutoSize = true;
+            this.label62.Enabled = false;
+            this.label62.Location = new System.Drawing.Point(461, 1464);
+            this.label62.Name = "label62";
+            this.label62.Size = new System.Drawing.Size(86, 25);
+            this.label62.TabIndex = 126;
+            this.label62.Text = "Prenom";
+            // 
+            // txtRemarqueEnfant9
+            // 
+            this.txtRemarqueEnfant9.Enabled = false;
+            this.txtRemarqueEnfant9.Location = new System.Drawing.Point(2061, 1472);
+            this.txtRemarqueEnfant9.Name = "txtRemarqueEnfant9";
+            this.txtRemarqueEnfant9.Size = new System.Drawing.Size(100, 31);
+            this.txtRemarqueEnfant9.TabIndex = 125;
+            // 
+            // txtPrenomEnfant9
+            // 
+            this.txtPrenomEnfant9.Enabled = false;
+            this.txtPrenomEnfant9.Location = new System.Drawing.Point(686, 1461);
+            this.txtPrenomEnfant9.Name = "txtPrenomEnfant9";
+            this.txtPrenomEnfant9.Size = new System.Drawing.Size(100, 31);
+            this.txtPrenomEnfant9.TabIndex = 124;
+            // 
+            // txtNomEnfant9
+            // 
+            this.txtNomEnfant9.Enabled = false;
+            this.txtNomEnfant9.Location = new System.Drawing.Point(185, 1465);
+            this.txtNomEnfant9.Name = "txtNomEnfant9";
+            this.txtNomEnfant9.Size = new System.Drawing.Size(100, 31);
+            this.txtNomEnfant9.TabIndex = 123;
+            // 
+            // label63
+            // 
+            this.label63.AutoSize = true;
+            this.label63.Enabled = false;
+            this.label63.Location = new System.Drawing.Point(1825, 1472);
+            this.label63.Name = "label63";
+            this.label63.Size = new System.Drawing.Size(122, 25);
+            this.label63.TabIndex = 122;
+            this.label63.Text = "Remarques";
+            // 
+            // label64
+            // 
+            this.label64.AutoSize = true;
+            this.label64.Enabled = false;
+            this.label64.Location = new System.Drawing.Point(32, 1459);
+            this.label64.Name = "label64";
+            this.label64.Size = new System.Drawing.Size(56, 25);
+            this.label64.TabIndex = 121;
+            this.label64.Text = "Nom";
+            // 
+            // label65
+            // 
+            this.label65.AutoSize = true;
+            this.label65.Enabled = false;
+            this.label65.Location = new System.Drawing.Point(1468, 1279);
+            this.label65.Name = "label65";
+            this.label65.Size = new System.Drawing.Size(61, 25);
+            this.label65.TabIndex = 120;
+            this.label65.Text = "Sexe";
+            // 
+            // label66
+            // 
+            this.label66.AutoSize = true;
+            this.label66.Enabled = false;
+            this.label66.Location = new System.Drawing.Point(841, 1273);
+            this.label66.Name = "label66";
+            this.label66.Size = new System.Drawing.Size(191, 25);
+            this.label66.TabIndex = 119;
+            this.label66.Text = "Date de naissance";
+            // 
+            // cmbSexeEnfant7
+            // 
+            this.cmbSexeEnfant7.Enabled = false;
+            this.cmbSexeEnfant7.FormattingEnabled = true;
+            this.cmbSexeEnfant7.Location = new System.Drawing.Point(1636, 1275);
+            this.cmbSexeEnfant7.Name = "cmbSexeEnfant7";
+            this.cmbSexeEnfant7.Size = new System.Drawing.Size(121, 33);
+            this.cmbSexeEnfant7.TabIndex = 118;
+            // 
+            // dtpDateNaissanceEnfant7
+            // 
+            this.dtpDateNaissanceEnfant7.Enabled = false;
+            this.dtpDateNaissanceEnfant7.Location = new System.Drawing.Point(1076, 1282);
+            this.dtpDateNaissanceEnfant7.Name = "dtpDateNaissanceEnfant7";
+            this.dtpDateNaissanceEnfant7.Size = new System.Drawing.Size(200, 31);
+            this.dtpDateNaissanceEnfant7.TabIndex = 117;
+            // 
+            // label67
+            // 
+            this.label67.AutoSize = true;
+            this.label67.Enabled = false;
+            this.label67.Location = new System.Drawing.Point(463, 1273);
+            this.label67.Name = "label67";
+            this.label67.Size = new System.Drawing.Size(86, 25);
+            this.label67.TabIndex = 116;
+            this.label67.Text = "Prenom";
+            // 
+            // txtRemarqueEnfant7
+            // 
+            this.txtRemarqueEnfant7.Enabled = false;
+            this.txtRemarqueEnfant7.Location = new System.Drawing.Point(2061, 1281);
+            this.txtRemarqueEnfant7.Name = "txtRemarqueEnfant7";
+            this.txtRemarqueEnfant7.Size = new System.Drawing.Size(100, 31);
+            this.txtRemarqueEnfant7.TabIndex = 115;
+            // 
+            // txtPrenomEnfant7
+            // 
+            this.txtPrenomEnfant7.Enabled = false;
+            this.txtPrenomEnfant7.Location = new System.Drawing.Point(686, 1270);
+            this.txtPrenomEnfant7.Name = "txtPrenomEnfant7";
+            this.txtPrenomEnfant7.Size = new System.Drawing.Size(100, 31);
+            this.txtPrenomEnfant7.TabIndex = 114;
+            // 
+            // txtNomEnfant7
+            // 
+            this.txtNomEnfant7.Enabled = false;
+            this.txtNomEnfant7.Location = new System.Drawing.Point(187, 1267);
+            this.txtNomEnfant7.Name = "txtNomEnfant7";
+            this.txtNomEnfant7.Size = new System.Drawing.Size(100, 31);
+            this.txtNomEnfant7.TabIndex = 113;
+            // 
+            // label68
+            // 
+            this.label68.AutoSize = true;
+            this.label68.Enabled = false;
+            this.label68.Location = new System.Drawing.Point(1825, 1278);
+            this.label68.Name = "label68";
+            this.label68.Size = new System.Drawing.Size(122, 25);
+            this.label68.TabIndex = 112;
+            this.label68.Text = "Remarques";
+            // 
+            // label69
+            // 
+            this.label69.AutoSize = true;
+            this.label69.Enabled = false;
+            this.label69.Location = new System.Drawing.Point(25, 1267);
+            this.label69.Name = "label69";
+            this.label69.Size = new System.Drawing.Size(56, 25);
+            this.label69.TabIndex = 111;
+            this.label69.Text = "Nom";
+            // 
+            // label38
+            // 
+            this.label38.AutoSize = true;
+            this.label38.Enabled = false;
+            this.label38.Location = new System.Drawing.Point(1468, 1120);
+            this.label38.Name = "label38";
+            this.label38.Size = new System.Drawing.Size(61, 25);
+            this.label38.TabIndex = 110;
+            this.label38.Text = "Sexe";
+            // 
+            // label41
+            // 
+            this.label41.AutoSize = true;
+            this.label41.Enabled = false;
+            this.label41.Location = new System.Drawing.Point(839, 1112);
+            this.label41.Name = "label41";
+            this.label41.Size = new System.Drawing.Size(191, 25);
+            this.label41.TabIndex = 109;
+            this.label41.Text = "Date de naissance";
+            // 
+            // cmbSexeEnfant5
+            // 
+            this.cmbSexeEnfant5.Enabled = false;
+            this.cmbSexeEnfant5.FormattingEnabled = true;
+            this.cmbSexeEnfant5.Location = new System.Drawing.Point(1636, 1117);
+            this.cmbSexeEnfant5.Name = "cmbSexeEnfant5";
+            this.cmbSexeEnfant5.Size = new System.Drawing.Size(121, 33);
+            this.cmbSexeEnfant5.TabIndex = 108;
+            // 
+            // dtpDateNaissanceEnfant5
+            // 
+            this.dtpDateNaissanceEnfant5.Enabled = false;
+            this.dtpDateNaissanceEnfant5.Location = new System.Drawing.Point(1076, 1112);
+            this.dtpDateNaissanceEnfant5.Name = "dtpDateNaissanceEnfant5";
+            this.dtpDateNaissanceEnfant5.Size = new System.Drawing.Size(200, 31);
+            this.dtpDateNaissanceEnfant5.TabIndex = 107;
+            // 
+            // label42
+            // 
+            this.label42.AutoSize = true;
+            this.label42.Enabled = false;
+            this.label42.Location = new System.Drawing.Point(461, 1112);
+            this.label42.Name = "label42";
+            this.label42.Size = new System.Drawing.Size(86, 25);
+            this.label42.TabIndex = 106;
+            this.label42.Text = "Prenom";
+            // 
+            // txtRemarqueEnfant5
+            // 
+            this.txtRemarqueEnfant5.Enabled = false;
+            this.txtRemarqueEnfant5.Location = new System.Drawing.Point(2061, 1120);
+            this.txtRemarqueEnfant5.Name = "txtRemarqueEnfant5";
+            this.txtRemarqueEnfant5.Size = new System.Drawing.Size(100, 31);
+            this.txtRemarqueEnfant5.TabIndex = 105;
+            // 
+            // txtPrenomEnfant5
+            // 
+            this.txtPrenomEnfant5.Enabled = false;
+            this.txtPrenomEnfant5.Location = new System.Drawing.Point(684, 1109);
+            this.txtPrenomEnfant5.Name = "txtPrenomEnfant5";
+            this.txtPrenomEnfant5.Size = new System.Drawing.Size(100, 31);
+            this.txtPrenomEnfant5.TabIndex = 104;
+            // 
+            // txtNomEnfant5
+            // 
+            this.txtNomEnfant5.Enabled = false;
+            this.txtNomEnfant5.Location = new System.Drawing.Point(185, 1106);
+            this.txtNomEnfant5.Name = "txtNomEnfant5";
+            this.txtNomEnfant5.Size = new System.Drawing.Size(100, 31);
+            this.txtNomEnfant5.TabIndex = 103;
+            // 
+            // label43
+            // 
+            this.label43.AutoSize = true;
+            this.label43.Enabled = false;
+            this.label43.Location = new System.Drawing.Point(1825, 1123);
+            this.label43.Name = "label43";
+            this.label43.Size = new System.Drawing.Size(122, 25);
+            this.label43.TabIndex = 102;
+            this.label43.Text = "Remarques";
+            // 
+            // label44
+            // 
+            this.label44.AutoSize = true;
+            this.label44.Enabled = false;
+            this.label44.Location = new System.Drawing.Point(23, 1106);
+            this.label44.Name = "label44";
+            this.label44.Size = new System.Drawing.Size(56, 25);
+            this.label44.TabIndex = 101;
+            this.label44.Text = "Nom";
+            // 
+            // label45
+            // 
+            this.label45.AutoSize = true;
+            this.label45.Enabled = false;
+            this.label45.Location = new System.Drawing.Point(1468, 1207);
+            this.label45.Name = "label45";
+            this.label45.Size = new System.Drawing.Size(61, 25);
+            this.label45.TabIndex = 100;
+            this.label45.Text = "Sexe";
+            // 
+            // label46
+            // 
+            this.label46.AutoSize = true;
+            this.label46.Enabled = false;
+            this.label46.Location = new System.Drawing.Point(841, 1196);
+            this.label46.Name = "label46";
+            this.label46.Size = new System.Drawing.Size(191, 25);
+            this.label46.TabIndex = 99;
+            this.label46.Text = "Date de naissance";
+            // 
+            // cmbSexeEnfant6
+            // 
+            this.cmbSexeEnfant6.Enabled = false;
+            this.cmbSexeEnfant6.FormattingEnabled = true;
+            this.cmbSexeEnfant6.Location = new System.Drawing.Point(1636, 1199);
+            this.cmbSexeEnfant6.Name = "cmbSexeEnfant6";
+            this.cmbSexeEnfant6.Size = new System.Drawing.Size(121, 33);
+            this.cmbSexeEnfant6.TabIndex = 98;
+            // 
+            // dtpDateNaissanceEnfant6
+            // 
+            this.dtpDateNaissanceEnfant6.Enabled = false;
+            this.dtpDateNaissanceEnfant6.Location = new System.Drawing.Point(1079, 1191);
+            this.dtpDateNaissanceEnfant6.Name = "dtpDateNaissanceEnfant6";
+            this.dtpDateNaissanceEnfant6.Size = new System.Drawing.Size(200, 31);
+            this.dtpDateNaissanceEnfant6.TabIndex = 97;
+            // 
+            // label47
+            // 
+            this.label47.AutoSize = true;
+            this.label47.Enabled = false;
+            this.label47.Location = new System.Drawing.Point(461, 1199);
+            this.label47.Name = "label47";
+            this.label47.Size = new System.Drawing.Size(86, 25);
+            this.label47.TabIndex = 96;
+            this.label47.Text = "Prenom";
+            // 
+            // txtRemarqueEnfant6
+            // 
+            this.txtRemarqueEnfant6.Enabled = false;
+            this.txtRemarqueEnfant6.Location = new System.Drawing.Point(2061, 1207);
+            this.txtRemarqueEnfant6.Name = "txtRemarqueEnfant6";
+            this.txtRemarqueEnfant6.Size = new System.Drawing.Size(100, 31);
+            this.txtRemarqueEnfant6.TabIndex = 95;
+            // 
+            // txtPrenomEnfant6
+            // 
+            this.txtPrenomEnfant6.Enabled = false;
+            this.txtPrenomEnfant6.Location = new System.Drawing.Point(686, 1196);
+            this.txtPrenomEnfant6.Name = "txtPrenomEnfant6";
+            this.txtPrenomEnfant6.Size = new System.Drawing.Size(100, 31);
+            this.txtPrenomEnfant6.TabIndex = 94;
+            // 
+            // txtNomEnfant6
+            // 
+            this.txtNomEnfant6.Enabled = false;
+            this.txtNomEnfant6.Location = new System.Drawing.Point(185, 1200);
+            this.txtNomEnfant6.Name = "txtNomEnfant6";
+            this.txtNomEnfant6.Size = new System.Drawing.Size(100, 31);
+            this.txtNomEnfant6.TabIndex = 93;
+            // 
+            // label48
+            // 
+            this.label48.AutoSize = true;
+            this.label48.Enabled = false;
+            this.label48.Location = new System.Drawing.Point(1825, 1207);
+            this.label48.Name = "label48";
+            this.label48.Size = new System.Drawing.Size(122, 25);
+            this.label48.TabIndex = 92;
+            this.label48.Text = "Remarques";
+            // 
+            // label49
+            // 
+            this.label49.AutoSize = true;
+            this.label49.Enabled = false;
+            this.label49.Location = new System.Drawing.Point(32, 1194);
+            this.label49.Name = "label49";
+            this.label49.Size = new System.Drawing.Size(56, 25);
+            this.label49.TabIndex = 91;
+            this.label49.Text = "Nom";
+            // 
+            // label50
+            // 
+            this.label50.AutoSize = true;
+            this.label50.Enabled = false;
+            this.label50.Location = new System.Drawing.Point(1468, 1027);
+            this.label50.Name = "label50";
+            this.label50.Size = new System.Drawing.Size(61, 25);
+            this.label50.TabIndex = 90;
+            this.label50.Text = "Sexe";
+            // 
+            // label51
+            // 
+            this.label51.AutoSize = true;
+            this.label51.Enabled = false;
+            this.label51.Location = new System.Drawing.Point(841, 1021);
+            this.label51.Name = "label51";
+            this.label51.Size = new System.Drawing.Size(191, 25);
+            this.label51.TabIndex = 89;
+            this.label51.Text = "Date de naissance";
+            // 
+            // cmbSexeEnfant4
+            // 
+            this.cmbSexeEnfant4.Enabled = false;
+            this.cmbSexeEnfant4.FormattingEnabled = true;
+            this.cmbSexeEnfant4.Location = new System.Drawing.Point(1636, 1023);
+            this.cmbSexeEnfant4.Name = "cmbSexeEnfant4";
+            this.cmbSexeEnfant4.Size = new System.Drawing.Size(121, 33);
+            this.cmbSexeEnfant4.TabIndex = 88;
+            // 
+            // dtpDateNaissanceEnfant4
+            // 
+            this.dtpDateNaissanceEnfant4.Enabled = false;
+            this.dtpDateNaissanceEnfant4.Location = new System.Drawing.Point(1076, 1030);
+            this.dtpDateNaissanceEnfant4.Name = "dtpDateNaissanceEnfant4";
+            this.dtpDateNaissanceEnfant4.Size = new System.Drawing.Size(200, 31);
+            this.dtpDateNaissanceEnfant4.TabIndex = 87;
+            // 
+            // label52
+            // 
+            this.label52.AutoSize = true;
+            this.label52.Enabled = false;
+            this.label52.Location = new System.Drawing.Point(463, 1021);
+            this.label52.Name = "label52";
+            this.label52.Size = new System.Drawing.Size(86, 25);
+            this.label52.TabIndex = 86;
+            this.label52.Text = "Prenom";
+            // 
+            // txtRemarqueEnfant4
+            // 
+            this.txtRemarqueEnfant4.Enabled = false;
+            this.txtRemarqueEnfant4.Location = new System.Drawing.Point(2061, 1029);
+            this.txtRemarqueEnfant4.Name = "txtRemarqueEnfant4";
+            this.txtRemarqueEnfant4.Size = new System.Drawing.Size(100, 31);
+            this.txtRemarqueEnfant4.TabIndex = 85;
+            // 
+            // txtPrenomEnfant4
+            // 
+            this.txtPrenomEnfant4.Enabled = false;
+            this.txtPrenomEnfant4.Location = new System.Drawing.Point(686, 1018);
+            this.txtPrenomEnfant4.Name = "txtPrenomEnfant4";
+            this.txtPrenomEnfant4.Size = new System.Drawing.Size(100, 31);
+            this.txtPrenomEnfant4.TabIndex = 84;
+            // 
+            // txtNomEnfant4
+            // 
+            this.txtNomEnfant4.Enabled = false;
+            this.txtNomEnfant4.Location = new System.Drawing.Point(187, 1015);
+            this.txtNomEnfant4.Name = "txtNomEnfant4";
+            this.txtNomEnfant4.Size = new System.Drawing.Size(100, 31);
+            this.txtNomEnfant4.TabIndex = 83;
+            // 
+            // label53
+            // 
+            this.label53.AutoSize = true;
+            this.label53.Enabled = false;
+            this.label53.Location = new System.Drawing.Point(1825, 1026);
+            this.label53.Name = "label53";
+            this.label53.Size = new System.Drawing.Size(122, 25);
+            this.label53.TabIndex = 82;
+            this.label53.Text = "Remarques";
+            // 
+            // label54
+            // 
+            this.label54.AutoSize = true;
+            this.label54.Enabled = false;
+            this.label54.Location = new System.Drawing.Point(25, 1015);
+            this.label54.Name = "label54";
+            this.label54.Size = new System.Drawing.Size(56, 25);
+            this.label54.TabIndex = 81;
+            this.label54.Text = "Nom";
+            // 
+            // label32
+            // 
+            this.label32.AutoSize = true;
+            this.label32.Location = new System.Drawing.Point(736, 84);
+            this.label32.Name = "label32";
+            this.label32.Size = new System.Drawing.Size(111, 25);
+            this.label32.TabIndex = 80;
+            this.label32.Text = "NoCivique";
+            // 
+            // txtNoCivique
+            // 
+            this.txtNoCivique.Location = new System.Drawing.Point(1021, 84);
+            this.txtNoCivique.Name = "txtNoCivique";
+            this.txtNoCivique.Size = new System.Drawing.Size(100, 31);
+            this.txtNoCivique.TabIndex = 79;
+            // 
+            // label25
+            // 
+            this.label25.AutoSize = true;
+            this.label25.Location = new System.Drawing.Point(6, 475);
+            this.label25.Name = "label25";
+            this.label25.Size = new System.Drawing.Size(111, 25);
+            this.label25.TabIndex = 78;
+            this.label25.Text = "Remarque";
+            // 
+            // txtRemarquePrincipal
+            // 
+            this.txtRemarquePrincipal.Location = new System.Drawing.Point(258, 489);
+            this.txtRemarquePrincipal.Name = "txtRemarquePrincipal";
+            this.txtRemarquePrincipal.Size = new System.Drawing.Size(100, 31);
+            this.txtRemarquePrincipal.TabIndex = 77;
             // 
             // label18
             // 
@@ -1050,6 +1652,7 @@
             this.label1.Size = new System.Drawing.Size(189, 25);
             this.label1.TabIndex = 10;
             this.label1.Text = "Abonné principal";
+            this.label1.Click += new System.EventHandler(this.label1_Click);
             // 
             // cmbSexePrincipal
             // 
@@ -1063,7 +1666,7 @@
             // 
             this.dateNaissancePrincipal.Location = new System.Drawing.Point(258, 222);
             this.dateNaissancePrincipal.Name = "dateNaissancePrincipal";
-            this.dateNaissancePrincipal.Size = new System.Drawing.Size(200, 31);
+            this.dateNaissancePrincipal.Size = new System.Drawing.Size(307, 31);
             this.dateNaissancePrincipal.TabIndex = 8;
             // 
             // txtTelephone
@@ -1115,607 +1718,6 @@
             this.txtNomPrincipal.Size = new System.Drawing.Size(100, 31);
             this.txtNomPrincipal.TabIndex = 0;
             // 
-            // label25
-            // 
-            this.label25.AutoSize = true;
-            this.label25.Location = new System.Drawing.Point(6, 475);
-            this.label25.Name = "label25";
-            this.label25.Size = new System.Drawing.Size(111, 25);
-            this.label25.TabIndex = 78;
-            this.label25.Text = "Remarque";
-            // 
-            // txtRemarquePrincipal
-            // 
-            this.txtRemarquePrincipal.Location = new System.Drawing.Point(258, 489);
-            this.txtRemarquePrincipal.Name = "txtRemarquePrincipal";
-            this.txtRemarquePrincipal.Size = new System.Drawing.Size(100, 31);
-            this.txtRemarquePrincipal.TabIndex = 77;
-            // 
-            // label32
-            // 
-            this.label32.AutoSize = true;
-            this.label32.Location = new System.Drawing.Point(736, 84);
-            this.label32.Name = "label32";
-            this.label32.Size = new System.Drawing.Size(111, 25);
-            this.label32.TabIndex = 80;
-            this.label32.Text = "NoCivique";
-            // 
-            // txtNoCivique
-            // 
-            this.txtNoCivique.Location = new System.Drawing.Point(1021, 84);
-            this.txtNoCivique.Name = "txtNoCivique";
-            this.txtNoCivique.Size = new System.Drawing.Size(100, 31);
-            this.txtNoCivique.TabIndex = 79;
-            // 
-            // label38
-            // 
-            this.label38.AutoSize = true;
-            this.label38.Enabled = false;
-            this.label38.Location = new System.Drawing.Point(1468, 1120);
-            this.label38.Name = "label38";
-            this.label38.Size = new System.Drawing.Size(61, 25);
-            this.label38.TabIndex = 110;
-            this.label38.Text = "Sexe";
-            // 
-            // label41
-            // 
-            this.label41.AutoSize = true;
-            this.label41.Enabled = false;
-            this.label41.Location = new System.Drawing.Point(839, 1112);
-            this.label41.Name = "label41";
-            this.label41.Size = new System.Drawing.Size(191, 25);
-            this.label41.TabIndex = 109;
-            this.label41.Text = "Date de naissance";
-            // 
-            // cmbSexeEnfant5
-            // 
-            this.cmbSexeEnfant5.Enabled = false;
-            this.cmbSexeEnfant5.FormattingEnabled = true;
-            this.cmbSexeEnfant5.Location = new System.Drawing.Point(1636, 1117);
-            this.cmbSexeEnfant5.Name = "cmbSexeEnfant5";
-            this.cmbSexeEnfant5.Size = new System.Drawing.Size(121, 33);
-            this.cmbSexeEnfant5.TabIndex = 108;
-            // 
-            // dtpDateNaissanceEnfant5
-            // 
-            this.dtpDateNaissanceEnfant5.Enabled = false;
-            this.dtpDateNaissanceEnfant5.Location = new System.Drawing.Point(1076, 1112);
-            this.dtpDateNaissanceEnfant5.Name = "dtpDateNaissanceEnfant5";
-            this.dtpDateNaissanceEnfant5.Size = new System.Drawing.Size(200, 31);
-            this.dtpDateNaissanceEnfant5.TabIndex = 107;
-            // 
-            // label42
-            // 
-            this.label42.AutoSize = true;
-            this.label42.Enabled = false;
-            this.label42.Location = new System.Drawing.Point(461, 1112);
-            this.label42.Name = "label42";
-            this.label42.Size = new System.Drawing.Size(86, 25);
-            this.label42.TabIndex = 106;
-            this.label42.Text = "Prenom";
-            // 
-            // txtRemarqueEnfant5
-            // 
-            this.txtRemarqueEnfant5.Enabled = false;
-            this.txtRemarqueEnfant5.Location = new System.Drawing.Point(2061, 1120);
-            this.txtRemarqueEnfant5.Name = "txtRemarqueEnfant5";
-            this.txtRemarqueEnfant5.Size = new System.Drawing.Size(100, 31);
-            this.txtRemarqueEnfant5.TabIndex = 105;
-            // 
-            // txtPrenomEnfant5
-            // 
-            this.txtPrenomEnfant5.Enabled = false;
-            this.txtPrenomEnfant5.Location = new System.Drawing.Point(684, 1109);
-            this.txtPrenomEnfant5.Name = "txtPrenomEnfant5";
-            this.txtPrenomEnfant5.Size = new System.Drawing.Size(100, 31);
-            this.txtPrenomEnfant5.TabIndex = 104;
-            // 
-            // txtNomEnfant5
-            // 
-            this.txtNomEnfant5.Enabled = false;
-            this.txtNomEnfant5.Location = new System.Drawing.Point(185, 1106);
-            this.txtNomEnfant5.Name = "txtNomEnfant5";
-            this.txtNomEnfant5.Size = new System.Drawing.Size(100, 31);
-            this.txtNomEnfant5.TabIndex = 103;
-            // 
-            // label43
-            // 
-            this.label43.AutoSize = true;
-            this.label43.Enabled = false;
-            this.label43.Location = new System.Drawing.Point(1825, 1123);
-            this.label43.Name = "label43";
-            this.label43.Size = new System.Drawing.Size(122, 25);
-            this.label43.TabIndex = 102;
-            this.label43.Text = "Remarques";
-            // 
-            // label44
-            // 
-            this.label44.AutoSize = true;
-            this.label44.Enabled = false;
-            this.label44.Location = new System.Drawing.Point(23, 1106);
-            this.label44.Name = "label44";
-            this.label44.Size = new System.Drawing.Size(56, 25);
-            this.label44.TabIndex = 101;
-            this.label44.Text = "Nom";
-            // 
-            // label45
-            // 
-            this.label45.AutoSize = true;
-            this.label45.Enabled = false;
-            this.label45.Location = new System.Drawing.Point(1468, 1207);
-            this.label45.Name = "label45";
-            this.label45.Size = new System.Drawing.Size(61, 25);
-            this.label45.TabIndex = 100;
-            this.label45.Text = "Sexe";
-            // 
-            // label46
-            // 
-            this.label46.AutoSize = true;
-            this.label46.Enabled = false;
-            this.label46.Location = new System.Drawing.Point(841, 1196);
-            this.label46.Name = "label46";
-            this.label46.Size = new System.Drawing.Size(191, 25);
-            this.label46.TabIndex = 99;
-            this.label46.Text = "Date de naissance";
-            // 
-            // cmbSexeEnfant6
-            // 
-            this.cmbSexeEnfant6.Enabled = false;
-            this.cmbSexeEnfant6.FormattingEnabled = true;
-            this.cmbSexeEnfant6.Location = new System.Drawing.Point(1636, 1199);
-            this.cmbSexeEnfant6.Name = "cmbSexeEnfant6";
-            this.cmbSexeEnfant6.Size = new System.Drawing.Size(121, 33);
-            this.cmbSexeEnfant6.TabIndex = 98;
-            // 
-            // dtpDateNaissanceEnfant6
-            // 
-            this.dtpDateNaissanceEnfant6.Enabled = false;
-            this.dtpDateNaissanceEnfant6.Location = new System.Drawing.Point(1079, 1191);
-            this.dtpDateNaissanceEnfant6.Name = "dtpDateNaissanceEnfant6";
-            this.dtpDateNaissanceEnfant6.Size = new System.Drawing.Size(200, 31);
-            this.dtpDateNaissanceEnfant6.TabIndex = 97;
-            // 
-            // label47
-            // 
-            this.label47.AutoSize = true;
-            this.label47.Enabled = false;
-            this.label47.Location = new System.Drawing.Point(461, 1199);
-            this.label47.Name = "label47";
-            this.label47.Size = new System.Drawing.Size(86, 25);
-            this.label47.TabIndex = 96;
-            this.label47.Text = "Prenom";
-            // 
-            // txtRemarqueEnfant6
-            // 
-            this.txtRemarqueEnfant6.Enabled = false;
-            this.txtRemarqueEnfant6.Location = new System.Drawing.Point(2061, 1207);
-            this.txtRemarqueEnfant6.Name = "txtRemarqueEnfant6";
-            this.txtRemarqueEnfant6.Size = new System.Drawing.Size(100, 31);
-            this.txtRemarqueEnfant6.TabIndex = 95;
-            // 
-            // txtPrenomEnfant6
-            // 
-            this.txtPrenomEnfant6.Enabled = false;
-            this.txtPrenomEnfant6.Location = new System.Drawing.Point(686, 1196);
-            this.txtPrenomEnfant6.Name = "txtPrenomEnfant6";
-            this.txtPrenomEnfant6.Size = new System.Drawing.Size(100, 31);
-            this.txtPrenomEnfant6.TabIndex = 94;
-            // 
-            // txtNomEnfant6
-            // 
-            this.txtNomEnfant6.Enabled = false;
-            this.txtNomEnfant6.Location = new System.Drawing.Point(185, 1200);
-            this.txtNomEnfant6.Name = "txtNomEnfant6";
-            this.txtNomEnfant6.Size = new System.Drawing.Size(100, 31);
-            this.txtNomEnfant6.TabIndex = 93;
-            // 
-            // label48
-            // 
-            this.label48.AutoSize = true;
-            this.label48.Enabled = false;
-            this.label48.Location = new System.Drawing.Point(1825, 1207);
-            this.label48.Name = "label48";
-            this.label48.Size = new System.Drawing.Size(122, 25);
-            this.label48.TabIndex = 92;
-            this.label48.Text = "Remarques";
-            // 
-            // label49
-            // 
-            this.label49.AutoSize = true;
-            this.label49.Enabled = false;
-            this.label49.Location = new System.Drawing.Point(32, 1194);
-            this.label49.Name = "label49";
-            this.label49.Size = new System.Drawing.Size(56, 25);
-            this.label49.TabIndex = 91;
-            this.label49.Text = "Nom";
-            // 
-            // label50
-            // 
-            this.label50.AutoSize = true;
-            this.label50.Enabled = false;
-            this.label50.Location = new System.Drawing.Point(1468, 1027);
-            this.label50.Name = "label50";
-            this.label50.Size = new System.Drawing.Size(61, 25);
-            this.label50.TabIndex = 90;
-            this.label50.Text = "Sexe";
-            // 
-            // label51
-            // 
-            this.label51.AutoSize = true;
-            this.label51.Enabled = false;
-            this.label51.Location = new System.Drawing.Point(841, 1021);
-            this.label51.Name = "label51";
-            this.label51.Size = new System.Drawing.Size(191, 25);
-            this.label51.TabIndex = 89;
-            this.label51.Text = "Date de naissance";
-            // 
-            // cmbSexeEnfant4
-            // 
-            this.cmbSexeEnfant4.Enabled = false;
-            this.cmbSexeEnfant4.FormattingEnabled = true;
-            this.cmbSexeEnfant4.Location = new System.Drawing.Point(1636, 1023);
-            this.cmbSexeEnfant4.Name = "cmbSexeEnfant4";
-            this.cmbSexeEnfant4.Size = new System.Drawing.Size(121, 33);
-            this.cmbSexeEnfant4.TabIndex = 88;
-            // 
-            // dtpDateNaissanceEnfant4
-            // 
-            this.dtpDateNaissanceEnfant4.Enabled = false;
-            this.dtpDateNaissanceEnfant4.Location = new System.Drawing.Point(1076, 1030);
-            this.dtpDateNaissanceEnfant4.Name = "dtpDateNaissanceEnfant4";
-            this.dtpDateNaissanceEnfant4.Size = new System.Drawing.Size(200, 31);
-            this.dtpDateNaissanceEnfant4.TabIndex = 87;
-            // 
-            // label52
-            // 
-            this.label52.AutoSize = true;
-            this.label52.Enabled = false;
-            this.label52.Location = new System.Drawing.Point(463, 1021);
-            this.label52.Name = "label52";
-            this.label52.Size = new System.Drawing.Size(86, 25);
-            this.label52.TabIndex = 86;
-            this.label52.Text = "Prenom";
-            // 
-            // txtRemarqueEnfant4
-            // 
-            this.txtRemarqueEnfant4.Enabled = false;
-            this.txtRemarqueEnfant4.Location = new System.Drawing.Point(2061, 1029);
-            this.txtRemarqueEnfant4.Name = "txtRemarqueEnfant4";
-            this.txtRemarqueEnfant4.Size = new System.Drawing.Size(100, 31);
-            this.txtRemarqueEnfant4.TabIndex = 85;
-            // 
-            // txtPrenomEnfant4
-            // 
-            this.txtPrenomEnfant4.Enabled = false;
-            this.txtPrenomEnfant4.Location = new System.Drawing.Point(686, 1018);
-            this.txtPrenomEnfant4.Name = "txtPrenomEnfant4";
-            this.txtPrenomEnfant4.Size = new System.Drawing.Size(100, 31);
-            this.txtPrenomEnfant4.TabIndex = 84;
-            // 
-            // txtNomEnfant4
-            // 
-            this.txtNomEnfant4.Enabled = false;
-            this.txtNomEnfant4.Location = new System.Drawing.Point(187, 1015);
-            this.txtNomEnfant4.Name = "txtNomEnfant4";
-            this.txtNomEnfant4.Size = new System.Drawing.Size(100, 31);
-            this.txtNomEnfant4.TabIndex = 83;
-            // 
-            // label53
-            // 
-            this.label53.AutoSize = true;
-            this.label53.Enabled = false;
-            this.label53.Location = new System.Drawing.Point(1825, 1026);
-            this.label53.Name = "label53";
-            this.label53.Size = new System.Drawing.Size(122, 25);
-            this.label53.TabIndex = 82;
-            this.label53.Text = "Remarques";
-            // 
-            // label54
-            // 
-            this.label54.AutoSize = true;
-            this.label54.Enabled = false;
-            this.label54.Location = new System.Drawing.Point(25, 1015);
-            this.label54.Name = "label54";
-            this.label54.Size = new System.Drawing.Size(56, 25);
-            this.label54.TabIndex = 81;
-            this.label54.Text = "Nom";
-            // 
-            // label55
-            // 
-            this.label55.AutoSize = true;
-            this.label55.Enabled = false;
-            this.label55.Location = new System.Drawing.Point(1468, 1377);
-            this.label55.Name = "label55";
-            this.label55.Size = new System.Drawing.Size(61, 25);
-            this.label55.TabIndex = 140;
-            this.label55.Text = "Sexe";
-            // 
-            // label56
-            // 
-            this.label56.AutoSize = true;
-            this.label56.Enabled = false;
-            this.label56.Location = new System.Drawing.Point(839, 1369);
-            this.label56.Name = "label56";
-            this.label56.Size = new System.Drawing.Size(191, 25);
-            this.label56.TabIndex = 139;
-            this.label56.Text = "Date de naissance";
-            // 
-            // cmbSexeEnfant8
-            // 
-            this.cmbSexeEnfant8.Enabled = false;
-            this.cmbSexeEnfant8.FormattingEnabled = true;
-            this.cmbSexeEnfant8.Location = new System.Drawing.Point(1636, 1374);
-            this.cmbSexeEnfant8.Name = "cmbSexeEnfant8";
-            this.cmbSexeEnfant8.Size = new System.Drawing.Size(121, 33);
-            this.cmbSexeEnfant8.TabIndex = 138;
-            // 
-            // dtpDateNaissanceEnfant8
-            // 
-            this.dtpDateNaissanceEnfant8.Enabled = false;
-            this.dtpDateNaissanceEnfant8.Location = new System.Drawing.Point(1076, 1369);
-            this.dtpDateNaissanceEnfant8.Name = "dtpDateNaissanceEnfant8";
-            this.dtpDateNaissanceEnfant8.Size = new System.Drawing.Size(200, 31);
-            this.dtpDateNaissanceEnfant8.TabIndex = 137;
-            // 
-            // label57
-            // 
-            this.label57.AutoSize = true;
-            this.label57.Enabled = false;
-            this.label57.Location = new System.Drawing.Point(461, 1369);
-            this.label57.Name = "label57";
-            this.label57.Size = new System.Drawing.Size(86, 25);
-            this.label57.TabIndex = 136;
-            this.label57.Text = "Prenom";
-            // 
-            // txtRemarqueEnfant8
-            // 
-            this.txtRemarqueEnfant8.Enabled = false;
-            this.txtRemarqueEnfant8.Location = new System.Drawing.Point(2061, 1377);
-            this.txtRemarqueEnfant8.Name = "txtRemarqueEnfant8";
-            this.txtRemarqueEnfant8.Size = new System.Drawing.Size(100, 31);
-            this.txtRemarqueEnfant8.TabIndex = 135;
-            // 
-            // txtPrenomEnfant8
-            // 
-            this.txtPrenomEnfant8.Enabled = false;
-            this.txtPrenomEnfant8.Location = new System.Drawing.Point(684, 1366);
-            this.txtPrenomEnfant8.Name = "txtPrenomEnfant8";
-            this.txtPrenomEnfant8.Size = new System.Drawing.Size(100, 31);
-            this.txtPrenomEnfant8.TabIndex = 134;
-            // 
-            // txtNomEnfant8
-            // 
-            this.txtNomEnfant8.Enabled = false;
-            this.txtNomEnfant8.Location = new System.Drawing.Point(185, 1363);
-            this.txtNomEnfant8.Name = "txtNomEnfant8";
-            this.txtNomEnfant8.Size = new System.Drawing.Size(100, 31);
-            this.txtNomEnfant8.TabIndex = 133;
-            // 
-            // label58
-            // 
-            this.label58.AutoSize = true;
-            this.label58.Enabled = false;
-            this.label58.Location = new System.Drawing.Point(1825, 1380);
-            this.label58.Name = "label58";
-            this.label58.Size = new System.Drawing.Size(122, 25);
-            this.label58.TabIndex = 132;
-            this.label58.Text = "Remarques";
-            // 
-            // label59
-            // 
-            this.label59.AutoSize = true;
-            this.label59.Enabled = false;
-            this.label59.Location = new System.Drawing.Point(23, 1363);
-            this.label59.Name = "label59";
-            this.label59.Size = new System.Drawing.Size(56, 25);
-            this.label59.TabIndex = 131;
-            this.label59.Text = "Nom";
-            // 
-            // label60
-            // 
-            this.label60.AutoSize = true;
-            this.label60.Enabled = false;
-            this.label60.Location = new System.Drawing.Point(1468, 1472);
-            this.label60.Name = "label60";
-            this.label60.Size = new System.Drawing.Size(61, 25);
-            this.label60.TabIndex = 130;
-            this.label60.Text = "Sexe";
-            // 
-            // label61
-            // 
-            this.label61.AutoSize = true;
-            this.label61.Enabled = false;
-            this.label61.Location = new System.Drawing.Point(841, 1461);
-            this.label61.Name = "label61";
-            this.label61.Size = new System.Drawing.Size(191, 25);
-            this.label61.TabIndex = 129;
-            this.label61.Text = "Date de naissance";
-            // 
-            // cmbSexeEnfant9
-            // 
-            this.cmbSexeEnfant9.Enabled = false;
-            this.cmbSexeEnfant9.FormattingEnabled = true;
-            this.cmbSexeEnfant9.Location = new System.Drawing.Point(1636, 1464);
-            this.cmbSexeEnfant9.Name = "cmbSexeEnfant9";
-            this.cmbSexeEnfant9.Size = new System.Drawing.Size(121, 33);
-            this.cmbSexeEnfant9.TabIndex = 128;
-            // 
-            // dtpDateNaissanceEnfant9
-            // 
-            this.dtpDateNaissanceEnfant9.Enabled = false;
-            this.dtpDateNaissanceEnfant9.Location = new System.Drawing.Point(1079, 1456);
-            this.dtpDateNaissanceEnfant9.Name = "dtpDateNaissanceEnfant9";
-            this.dtpDateNaissanceEnfant9.Size = new System.Drawing.Size(200, 31);
-            this.dtpDateNaissanceEnfant9.TabIndex = 127;
-            // 
-            // label62
-            // 
-            this.label62.AutoSize = true;
-            this.label62.Enabled = false;
-            this.label62.Location = new System.Drawing.Point(461, 1464);
-            this.label62.Name = "label62";
-            this.label62.Size = new System.Drawing.Size(86, 25);
-            this.label62.TabIndex = 126;
-            this.label62.Text = "Prenom";
-            // 
-            // txtRemarqueEnfant9
-            // 
-            this.txtRemarqueEnfant9.Enabled = false;
-            this.txtRemarqueEnfant9.Location = new System.Drawing.Point(2061, 1472);
-            this.txtRemarqueEnfant9.Name = "txtRemarqueEnfant9";
-            this.txtRemarqueEnfant9.Size = new System.Drawing.Size(100, 31);
-            this.txtRemarqueEnfant9.TabIndex = 125;
-            // 
-            // txtPrenomEnfant9
-            // 
-            this.txtPrenomEnfant9.Enabled = false;
-            this.txtPrenomEnfant9.Location = new System.Drawing.Point(686, 1461);
-            this.txtPrenomEnfant9.Name = "txtPrenomEnfant9";
-            this.txtPrenomEnfant9.Size = new System.Drawing.Size(100, 31);
-            this.txtPrenomEnfant9.TabIndex = 124;
-            // 
-            // txtNomEnfant9
-            // 
-            this.txtNomEnfant9.Enabled = false;
-            this.txtNomEnfant9.Location = new System.Drawing.Point(185, 1465);
-            this.txtNomEnfant9.Name = "txtNomEnfant9";
-            this.txtNomEnfant9.Size = new System.Drawing.Size(100, 31);
-            this.txtNomEnfant9.TabIndex = 123;
-            // 
-            // label63
-            // 
-            this.label63.AutoSize = true;
-            this.label63.Enabled = false;
-            this.label63.Location = new System.Drawing.Point(1825, 1472);
-            this.label63.Name = "label63";
-            this.label63.Size = new System.Drawing.Size(122, 25);
-            this.label63.TabIndex = 122;
-            this.label63.Text = "Remarques";
-            // 
-            // label64
-            // 
-            this.label64.AutoSize = true;
-            this.label64.Enabled = false;
-            this.label64.Location = new System.Drawing.Point(32, 1459);
-            this.label64.Name = "label64";
-            this.label64.Size = new System.Drawing.Size(56, 25);
-            this.label64.TabIndex = 121;
-            this.label64.Text = "Nom";
-            // 
-            // label65
-            // 
-            this.label65.AutoSize = true;
-            this.label65.Enabled = false;
-            this.label65.Location = new System.Drawing.Point(1468, 1279);
-            this.label65.Name = "label65";
-            this.label65.Size = new System.Drawing.Size(61, 25);
-            this.label65.TabIndex = 120;
-            this.label65.Text = "Sexe";
-            // 
-            // label66
-            // 
-            this.label66.AutoSize = true;
-            this.label66.Enabled = false;
-            this.label66.Location = new System.Drawing.Point(841, 1273);
-            this.label66.Name = "label66";
-            this.label66.Size = new System.Drawing.Size(191, 25);
-            this.label66.TabIndex = 119;
-            this.label66.Text = "Date de naissance";
-            // 
-            // cmbSexeEnfant7
-            // 
-            this.cmbSexeEnfant7.Enabled = false;
-            this.cmbSexeEnfant7.FormattingEnabled = true;
-            this.cmbSexeEnfant7.Location = new System.Drawing.Point(1636, 1275);
-            this.cmbSexeEnfant7.Name = "cmbSexeEnfant7";
-            this.cmbSexeEnfant7.Size = new System.Drawing.Size(121, 33);
-            this.cmbSexeEnfant7.TabIndex = 118;
-            // 
-            // dtpDateNaissanceEnfant7
-            // 
-            this.dtpDateNaissanceEnfant7.Enabled = false;
-            this.dtpDateNaissanceEnfant7.Location = new System.Drawing.Point(1076, 1282);
-            this.dtpDateNaissanceEnfant7.Name = "dtpDateNaissanceEnfant7";
-            this.dtpDateNaissanceEnfant7.Size = new System.Drawing.Size(200, 31);
-            this.dtpDateNaissanceEnfant7.TabIndex = 117;
-            // 
-            // label67
-            // 
-            this.label67.AutoSize = true;
-            this.label67.Enabled = false;
-            this.label67.Location = new System.Drawing.Point(463, 1273);
-            this.label67.Name = "label67";
-            this.label67.Size = new System.Drawing.Size(86, 25);
-            this.label67.TabIndex = 116;
-            this.label67.Text = "Prenom";
-            // 
-            // txtRemarqueEnfant7
-            // 
-            this.txtRemarqueEnfant7.Enabled = false;
-            this.txtRemarqueEnfant7.Location = new System.Drawing.Point(2061, 1281);
-            this.txtRemarqueEnfant7.Name = "txtRemarqueEnfant7";
-            this.txtRemarqueEnfant7.Size = new System.Drawing.Size(100, 31);
-            this.txtRemarqueEnfant7.TabIndex = 115;
-            // 
-            // txtPrenomEnfant7
-            // 
-            this.txtPrenomEnfant7.Enabled = false;
-            this.txtPrenomEnfant7.Location = new System.Drawing.Point(686, 1270);
-            this.txtPrenomEnfant7.Name = "txtPrenomEnfant7";
-            this.txtPrenomEnfant7.Size = new System.Drawing.Size(100, 31);
-            this.txtPrenomEnfant7.TabIndex = 114;
-            // 
-            // txtNomEnfant7
-            // 
-            this.txtNomEnfant7.Enabled = false;
-            this.txtNomEnfant7.Location = new System.Drawing.Point(187, 1267);
-            this.txtNomEnfant7.Name = "txtNomEnfant7";
-            this.txtNomEnfant7.Size = new System.Drawing.Size(100, 31);
-            this.txtNomEnfant7.TabIndex = 113;
-            // 
-            // label68
-            // 
-            this.label68.AutoSize = true;
-            this.label68.Enabled = false;
-            this.label68.Location = new System.Drawing.Point(1825, 1278);
-            this.label68.Name = "label68";
-            this.label68.Size = new System.Drawing.Size(122, 25);
-            this.label68.TabIndex = 112;
-            this.label68.Text = "Remarques";
-            // 
-            // label69
-            // 
-            this.label69.AutoSize = true;
-            this.label69.Enabled = false;
-            this.label69.Location = new System.Drawing.Point(25, 1267);
-            this.label69.Name = "label69";
-            this.label69.Size = new System.Drawing.Size(56, 25);
-            this.label69.TabIndex = 111;
-            this.label69.Text = "Nom";
-            // 
-            // nudNombreEnfants
-            // 
-            this.nudNombreEnfants.Location = new System.Drawing.Point(258, 422);
-            this.nudNombreEnfants.Maximum = new decimal(new int[] {
-            9,
-            0,
-            0,
-            0});
-            this.nudNombreEnfants.Minimum = new decimal(new int[] {
-            3,
-            0,
-            0,
-            0});
-            this.nudNombreEnfants.Name = "nudNombreEnfants";
-            this.nudNombreEnfants.Size = new System.Drawing.Size(120, 31);
-            this.nudNombreEnfants.TabIndex = 141;
-            this.nudNombreEnfants.Value = new decimal(new int[] {
-            3,
-            0,
-            0,
-            0});
-            this.nudNombreEnfants.ValueChanged += new System.EventHandler(this.nudNombreEnfants_ValueChanged);
-            // 
             // frmAbonnement
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(12F, 25F);
@@ -1726,6 +1728,7 @@
             this.StartPosition = System.Windows.Forms.FormStartPosition.WindowsDefaultBounds;
             this.Text = "Abonnement";
             this.WindowState = System.Windows.Forms.FormWindowState.Maximized;
+            this.Load += new System.EventHandler(this.frmAbonnement_Load);
             ((System.ComponentModel.ISupportInitialize)(this.dgvAbonnements)).EndInit();
             ((System.ComponentModel.ISupportInitialize)(this.abonnementBindingSource)).EndInit();
             this.tabControl1.ResumeLayout(false);

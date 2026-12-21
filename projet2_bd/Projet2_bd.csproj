@@ -151,11 +151,17 @@
     <EmbeddedResource Include="frmGestionEmployes.resx">
       <DependentUpon>frmGestionEmployes.cs</DependentUpon>
     </EmbeddedResource>
+    <EmbeddedResource Include="frmMiseAJourAbonnes.resx">
+      <DependentUpon>frmMiseAJourAbonnes.cs</DependentUpon>
+    </EmbeddedResource>
     <EmbeddedResource Include="frmPartie.resx">
       <DependentUpon>frmPartie.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="frmRapports.resx">
       <DependentUpon>frmRapports.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmReabonnement.resx">
+      <DependentUpon>frmReabonnement.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="login.resx">
       <DependentUpon>login.cs</DependentUpon>
@@ -181,6 +187,7 @@
       <DependentUpon>LaBase.dbml</DependentUpon>
     </None>
     <None Include="Properties\DataSources\Abonnement.datasource" />
+    <None Include="Properties\DataSources\Reabonnement.datasource" />
     <None Include="Properties\Settings.settings">
       <Generator>SettingsSingleFileGenerator</Generator>
       <LastGenOutput>Settings.Designer.cs</LastGenOutput>
