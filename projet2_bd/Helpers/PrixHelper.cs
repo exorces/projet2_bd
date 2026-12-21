@@ -23,7 +23,10 @@ namespace WindowsFormsApp1
         public static bool PrixModifiablesCetteAnnee(LaBaseDataContext db)
         {
             int annee = DateTime.Today.Year;
-            return !db.PrixDepensesAbonnements.Any(p => p.Annee == annee);
+            var prixDeCetteAnnee = from p in db.PrixDepensesAbonnements
+                                   where p.Annee == annee
+                                   select p;
+            return !prixDeCetteAnnee.Any();
         }
     }
 }

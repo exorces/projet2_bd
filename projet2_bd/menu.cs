@@ -115,7 +115,7 @@ namespace WindowsFormsApp1
         private void btnModifierPrix_Click(object sender, EventArgs e)
         {
             this.Hide();
-            using (frmPrixDepenses frm = new frmPrixDepenses())
+            using (frmPrix frm = new frmPrix())
             {
                 frm.ShowDialog();
             }

@@ -28,6 +28,7 @@
         /// </summary>
         private void InitializeComponent()
         {
+            this.components = new System.ComponentModel.Container();
             this.lblTitre = new System.Windows.Forms.Label();
             this.lblAbonnement = new System.Windows.Forms.Label();
             this.cboAbonnement = new System.Windows.Forms.ComboBox();
@@ -42,7 +43,9 @@
             this.lblDate = new System.Windows.Forms.Label();
             this.btnInscrire = new System.Windows.Forms.Button();
             this.btnFermer = new System.Windows.Forms.Button();
+            this.errMessage = new System.Windows.Forms.ErrorProvider(this.components);
             ((System.ComponentModel.ISupportInitialize)(this.nudPointage)).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)(this.errMessage)).BeginInit();
             this.SuspendLayout();
             // 
             // lblTitre
@@ -73,6 +76,7 @@
             this.cboAbonnement.Size = new System.Drawing.Size(613, 40);
             this.cboAbonnement.TabIndex = 2;
             this.cboAbonnement.SelectedIndexChanged += new System.EventHandler(this.cboAbonnement_SelectedIndexChanged);
+            this.cboAbonnement.Validating += new System.ComponentModel.CancelEventHandler(this.cboAbonnement_Validating);
             // 
             // lblStatut
             // 
@@ -101,6 +105,7 @@
             this.cboTerrain.Size = new System.Drawing.Size(613, 40);
             this.cboTerrain.TabIndex = 5;
             this.cboTerrain.SelectedIndexChanged += new System.EventHandler(this.cboTerrain_SelectedIndexChanged);
+            this.cboTerrain.Validating += new System.ComponentModel.CancelEventHandler(this.cboTerrain_Validating);
             // 
             // lblPointage
             // 
@@ -183,6 +188,7 @@
             // 
             // btnFermer
             // 
+            this.btnFermer.CausesValidation = false;
             this.btnFermer.DialogResult = System.Windows.Forms.DialogResult.Cancel;
             this.btnFermer.Location = new System.Drawing.Point(724, 693);
             this.btnFermer.Name = "btnFermer";
@@ -192,13 +198,18 @@
             this.btnFermer.UseVisualStyleBackColor = true;
             this.btnFermer.Click += new System.EventHandler(this.btnFermer_Click);
             // 
+            // errMessage
+            // 
+            this.errMessage.ContainerControl = this;
+            // 
             // frmPartie
             // 
             this.AcceptButton = this.btnInscrire;
-            this.AutoScaleDimensions = new System.Drawing.SizeF(13F, 32F);
-            this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
+            this.AutoScaleDimensions = new System.Drawing.SizeF(192F, 192F);
+            this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Dpi;
+            this.AutoValidate = System.Windows.Forms.AutoValidate.EnableAllowFocusChange;
             this.CancelButton = this.btnFermer;
-            this.ClientSize = new System.Drawing.Size(916, 804);
+            this.ClientSize = new System.Drawing.Size(936, 804);
             this.Controls.Add(this.lblTitre);
             this.Controls.Add(this.lblAbonnement);
             this.Controls.Add(this.cboAbonnement);
@@ -222,6 +233,7 @@
             this.Text = "Inscription d\'une partie";
             this.Load += new System.EventHandler(this.frmPartie_Load);
             ((System.ComponentModel.ISupportInitialize)(this.nudPointage)).EndInit();
+            ((System.ComponentModel.ISupportInitialize)(this.errMessage)).EndInit();
             this.ResumeLayout(false);
             this.PerformLayout();
 
@@ -243,5 +255,6 @@
         private System.Windows.Forms.Label lblDate;
         private System.Windows.Forms.Button btnInscrire;
         private System.Windows.Forms.Button btnFermer;
+        private System.Windows.Forms.ErrorProvider errMessage;
     }
 }

@@ -325,7 +325,7 @@
             this.tabControl1.Location = new System.Drawing.Point(0, 0);
             this.tabControl1.Name = "tabControl1";
             this.tabControl1.SelectedIndex = 0;
-            this.tabControl1.Size = new System.Drawing.Size(2472, 1759);
+            this.tabControl1.Size = new System.Drawing.Size(2472, 1559);
             this.tabControl1.TabIndex = 1;
             // 
             // tabPage1
@@ -334,7 +334,7 @@
             this.tabPage1.Location = new System.Drawing.Point(8, 39);
             this.tabPage1.Name = "tabPage1";
             this.tabPage1.Padding = new System.Windows.Forms.Padding(3);
-            this.tabPage1.Size = new System.Drawing.Size(2456, 1712);
+            this.tabPage1.Size = new System.Drawing.Size(2456, 1512);
             this.tabPage1.TabIndex = 0;
             this.tabPage1.Text = "tabPage1";
             this.tabPage1.UseVisualStyleBackColor = true;
@@ -1722,7 +1722,7 @@
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(12F, 25F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.ClientSize = new System.Drawing.Size(2472, 1759);
+            this.ClientSize = new System.Drawing.Size(2472, 1559);
             this.Controls.Add(this.tabControl1);
             this.Name = "frmAbonnement";
             this.StartPosition = System.Windows.Forms.FormStartPosition.WindowsDefaultBounds;

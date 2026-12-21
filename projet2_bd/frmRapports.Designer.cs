@@ -89,7 +89,7 @@
             this.tabControl1.Location = new System.Drawing.Point(12, 123);
             this.tabControl1.Name = "tabControl1";
             this.tabControl1.SelectedIndex = 0;
-            this.tabControl1.Size = new System.Drawing.Size(1486, 551);
+            this.tabControl1.Size = new System.Drawing.Size(1454, 551);
             this.tabControl1.TabIndex = 0;
             // 
             // tabPage1
@@ -98,7 +98,7 @@
             this.tabPage1.Location = new System.Drawing.Point(8, 39);
             this.tabPage1.Name = "tabPage1";
             this.tabPage1.Padding = new System.Windows.Forms.Padding(3);
-            this.tabPage1.Size = new System.Drawing.Size(1470, 504);
+            this.tabPage1.Size = new System.Drawing.Size(1438, 504);
             this.tabPage1.TabIndex = 0;
             this.tabPage1.Text = "Dépenses par employé";
             this.tabPage1.UseVisualStyleBackColor = true;
@@ -118,7 +118,7 @@
             this.lvDepEmploye.HideSelection = false;
             this.lvDepEmploye.Location = new System.Drawing.Point(3, 3);
             this.lvDepEmploye.Name = "lvDepEmploye";
-            this.lvDepEmploye.Size = new System.Drawing.Size(1464, 498);
+            this.lvDepEmploye.Size = new System.Drawing.Size(1432, 498);
             this.lvDepEmploye.TabIndex = 0;
             this.lvDepEmploye.UseCompatibleStateImageBehavior = false;
             this.lvDepEmploye.View = System.Windows.Forms.View.Details;
@@ -416,9 +416,9 @@
             // 
             // frmRapports
             // 
-            this.AutoScaleDimensions = new System.Drawing.SizeF(12F, 25F);
-            this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.ClientSize = new System.Drawing.Size(1514, 697);
+            this.AutoScaleDimensions = new System.Drawing.SizeF(192F, 192F);
+            this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Dpi;
+            this.ClientSize = new System.Drawing.Size(1482, 697);
             this.Controls.Add(this.label1);
             this.Controls.Add(this.tabControl1);
             this.Name = "frmRapports";
