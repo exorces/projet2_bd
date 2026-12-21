@@ -135,7 +135,7 @@ namespace WindowsFormsApp1
         private void btnInscriptionDepense_Click(object sender, EventArgs e)
         {
             this.Hide();
-            using (frmInscriptionDepense frm = new frmInscriptionDepense())
+            using (frmInscriptionDepense frm = new frmInscriptionDepense(employeConnecte))
             {
                 frm.ShowDialog();
             }
